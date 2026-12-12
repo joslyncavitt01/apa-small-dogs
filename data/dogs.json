@@ -1,5 +1,5 @@
 {
- "updated": "December 12, 2026 at 4:43 PM",
+ "updated": "December 12, 2026 at 5:13 PM",
  "dogs": [
   {
    "id": "199986",
@@ -188,7 +188,7 @@
    "ageMonths": 38,
    "age": "3 years",
    "weight": "11 lb",
-   "where": "At the shelter",
+   "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/950a595b6a9dfa66d2720f7054b26497/bb11bd79037be499fffe2eb0bd1255aa.jpeg",
    "photos": [
     "https://new-s3.shelterluv.com/profile-pictures/950a595b6a9dfa66d2720f7054b26497/bb11bd79037be499fffe2eb0bd1255aa.jpeg",
@@ -213,7 +213,7 @@
    "altered": false,
    "since": "October 2026",
    "daysWithUs": 52,
-   "campus": "Tarrytown Adoption Center",
+   "campus": "In a foster home",
    "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
