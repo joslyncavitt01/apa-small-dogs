@@ -1,5 +1,5 @@
 {
- "updated": "December 12, 2026 at 7:11 AM",
+ "updated": "December 12, 2026 at 7:22 AM",
  "dogs": [
   {
    "id": "199986",
@@ -11,6 +11,17 @@
    "weight": "4 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Grey",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 11,
+   "campus": "In a foster home",
+   "stage": "Puppy",
    "bio": "Meet Jed, a tiny little guy who is just starting to discover how big and wonderful the world can be! At this tender stage of life, every squeaky toy, sunny patch on the floor, and gentle belly rub is a brand-new adventure. Jed is looking for a patient, loving home ready to show him the ropes, celebrate all his puppy milestones, and give him a cozy spot to curl up after a busy day of exploring. If you're ready to raise a loyal best friend from the ground up, Jed is ready to grow right alongside you."
   },
   {
@@ -23,6 +34,26 @@
    "weight": "19 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/70ff7a5027f0998462025cf208da9ed2/ac1ec9f1813488dd34a87dc6f3643e1e.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/70ff7a5027f0998462025cf208da9ed2/ac1ec9f1813488dd34a87dc6f3643e1e.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/178d38c5a47ecc2fbf99d9a97e487e0e/5121274f7a0034357b5d5f47cee6bca6.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/77c2796f0c980b3417c14ce20ba83262/5cf58628979ea18e667702b95f714597.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/f4ba1e2f04a904d707cc1f7498e194e6/3dd83759fc7c76b8ba2d1296a8c7ddb7.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/473f5dfd0175395d8d8d1922f64d8c16/65e4fdb1b25b814d7a2d72b385969732.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/96ce78119789d01d0bbd3daff6334d2d/903000233afdf4001e42accb67872d9a.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/33beb404262ae3391b250a4a75fde429/d4f8c8e4a16c0622d13e0c65e3d11c48.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Good with Dogs",
+    "Housetrained"
+   ],
+   "color": "Black",
+   "altered": true,
+   "since": "November 2026",
+   "daysWithUs": 38,
+   "campus": "In a foster home",
+   "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -35,6 +66,30 @@
    "weight": "11 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/ab2da32d9ccda28700908198366bd2c9/ce02e7a780a9b0055b17c3113f64f931.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/ab2da32d9ccda28700908198366bd2c9/ce02e7a780a9b0055b17c3113f64f931.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/f71ccb5ad53eb2130277be4ba8236ff4/177348300dc5cba6d5483f77871b0e2b.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/187d4a2f7cb4b6b7c4a1afdc56f1dcf2/91049cad4bc93db53f50474e57daaf30.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/a1024a998b0697bdb59d38dd53564329/8adf75b82dfe427c2f2f683b250e3853.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/12f4f4660cc65bbc1fc6ab01e9609b47/43cb8b1945d8f4ec54bc64e621567da6.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/f479d61613151ebe60b1362ef0427862/9b992724780590354b2a9655c4d67184.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/cb68dc8c604351aa23e2fb5b51a9bd73/c7c12a0a42c45d3b923453d2671b575f.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/25711059ed4064c57c356056c5575047/308f0f67b84a70b508f7584d33d0119f.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/ffd9648ebe76c32e34119359fd238cc6/a95bcfc7928b1bf9b7dd4a2d8d61e1ee.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/859adb0b92a0739bf7596071bde3e412/3795f803ace9d442b455f0e652d517ff.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/884805177834f9aa65899d866550f09a/4b0f6c278935a7ec9e08c11749d37275.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/d987a94a85160b51e4f8d92d55e5c6a9/17913c533f7ef78ce13ad8fa24c98854.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Housetrained"
+   ],
+   "color": "White",
+   "altered": true,
+   "since": "April 2026",
+   "daysWithUs": 232,
+   "campus": "In a foster home",
+   "stage": "Adult",
    "bio": "Pip is a very curious and super playful dog, he loves to play fetch and will bring the toy of his daily choice (he rotates through all of them) to throw it for him, we haven't discovered what is the maximum amount of time he can do it for, he has quite the stamina. He loves going on walks and does not pull the leash, he can spend a long time in just one spot sniffing and carefully exploring. He is super motivated by food, and if he can see his food on the counter, he will constantly stare at it. \nOnce he warms up to people, he is very affectionate and gets quickly attached. He loves to snuggle, and just be close to people, but his safe space is his little dog bed, he will climb in when it is time to go to sleep or whenever he wants to take a nap during the day."
   },
   {
@@ -47,6 +102,24 @@
    "weight": "22 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/5d4b264e53a05c6b479eceae82646149/8487e3f9a4b308ce23ed7231ad83df60.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/5d4b264e53a05c6b479eceae82646149/8487e3f9a4b308ce23ed7231ad83df60.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/3c80d2faa3a56b98d6b56594a4e43176/80a970b0e7a387030fa643ae672b4e72.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/1119b7e095c8af37a83ccf3f57b8b760/eb4feb9dc12e64acf294ffd7af9e2746.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/a251b5febde1034bf649296e84fc11e1/4b6806eed33547eb0aad6177eff58786.JPG",
+    "https://new-s3.shelterluv.com/profile-pictures/847b2720ced5bb9528cdf33f61c358f8/61978e71842c679c983e0ba2db431dae.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/6a64478c51bb7b97cd1b62c55ba5100f/eb2da1d355d1ebeff5b410ef1a3d01a5.jpg"
+   ],
+   "videos": [],
+   "traits": [
+    "Crate-Trained"
+   ],
+   "color": "Tan",
+   "altered": false,
+   "since": "November 2026",
+   "daysWithUs": 34,
+   "campus": "In a foster home",
+   "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -59,6 +132,21 @@
    "weight": "12 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/6c911357511177bd11708a606f30e2f1/698c7b38c171272d63c1358a6b68ac64.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/6c911357511177bd11708a606f30e2f1/698c7b38c171272d63c1358a6b68ac64.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/1a8aa65c264d0a014e847008cd77b583/ae2670291670f8a285a858d7ac5ff8c1.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/a6b62d6e0593a3857862ec83945f73f0/a076247057cb5ed1059b911e6d83c1a6.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/815aed76ef666d44c68a6a1cd616337c/08844d3b0967a85e5dacd3b8245f2d10.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/8b2f99697afb8dddf268aebafce80a70/2e1f6f4ef07bad15475c026c22b8ce7d.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Red/Mahogany/Fawn",
+   "altered": false,
+   "since": "October 2026",
+   "daysWithUs": 47,
+   "campus": "In a foster home",
+   "stage": "Adult",
    "bio": "Whether you're at a park with friends or cozied up on the couch, Biscotti is a gentle little guy who just wants to be by your side. \n\nBiscotti does well on a leash, around kids and other dogs. He's still a bit timid with new people and experiences, but is gaining confidence every day and will appreciate a patient home. He also enjoys short play sessions with humans and stuffies.\n\nA note about his medical journey: Biscotti has an injury to his right eye, but it's showing signs of improvement with eye drops and medication.\n\nBiscotti has already come such a long way, and he's ready to find someone who will love his gentle personality and give him the patience and comfort he deserves.\n\nInquire today to meet this sweet boy!"
   },
   {
@@ -71,6 +159,25 @@
    "weight": "20 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/8febde04abf737f5f86f9de65a42df4c/e1210a25f70c8ec64df87d8e25a24324.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/8febde04abf737f5f86f9de65a42df4c/e1210a25f70c8ec64df87d8e25a24324.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/63f03c3670348f5b5ecd7bad14298d92/6534c150e2aaf4bba31a5551422bb39a.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/0c363f81da18c8ae404de0676c454bd7/fba981a624c86f7abe521f7d1103985d.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/8c0e4a941c97d989e55f928ba13ec51a/20cbe12f752a62e0943c74b3d6adb1c9.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/9d9394e22eb1005f028364c3b8abeba2/54b6c8d036988cbdc7652dc7cae8835e.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/0471beafc892992f04da47d6f0212892/90bfb84aefdca16edc281d34de2e1b8a.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Good with Dogs",
+    "Housetrained"
+   ],
+   "color": "Black/Tan",
+   "altered": true,
+   "since": "November 2026",
+   "daysWithUs": 25,
+   "campus": "In a foster home",
+   "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -83,6 +190,31 @@
    "weight": "11 lb",
    "where": "At the shelter",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/950a595b6a9dfa66d2720f7054b26497/bb11bd79037be499fffe2eb0bd1255aa.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/950a595b6a9dfa66d2720f7054b26497/bb11bd79037be499fffe2eb0bd1255aa.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/4982285599baff177adaf56b96de303e/77dba47d1073940ec01a77ed9703b396.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/d1248fc9660b9feb7861aa2ebd101bdd/5551a9fec3073cffe002a77c23f44f3b.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/c784dc80dd9ee208492c0baad5ba1215/37bc08d9446da96a4a51a5f87d188cf7.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/dc11394938c2bfdd8943e6651e48983b/61618f9ea84f37f3cb487585d3389f4c.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/e1968252792b4a249899eb214eea35ae/7d2dc3b3d693bce3e027794880bb95b3.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/ea55f740e90089aa8a5b619c335278b3/d7fb4f2eae43e23824fd983785f58836.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/8f4eddfbfb9a1b66c13e3dd15e822ba1/72ea168e673c48442ca825f3d989b3ed.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/c416a8c4f800cd0cc79abc896e1211e4/5e32cd44ba5b65eb0c6dc71ea2b02207.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/9d055f97a284097a2017af05fd9b3ba4/df6550ef67c13a0562599fd43c1af08f.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/9844df2ec70fccb14f61ccbd1c8901b4/42be33aaf47693955d02bc46378f71d6.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/56ca764b963f68b58346d51481290805/c4af286a7f6643fe1c0d585035e79a6d.jpg"
+   ],
+   "videos": [],
+   "traits": [
+    "Good with Dogs",
+    "Housetrained"
+   ],
+   "color": "White",
+   "altered": false,
+   "since": "October 2026",
+   "daysWithUs": 52,
+   "campus": "Tarrytown Adoption Center",
+   "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -95,6 +227,18 @@
    "weight": "11 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/6a3d259a8a0d07212a9fa0f3c79b9dbe/76e9dbe252dcd9f56b504f9fd95c8fa0.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/6a3d259a8a0d07212a9fa0f3c79b9dbe/76e9dbe252dcd9f56b504f9fd95c8fa0.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/6278ce4c57044944c2dcb88892fd4898/2053b650e76063862f7e9ec005202f73.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Tan",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 11,
+   "campus": "In a foster home",
+   "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -107,6 +251,18 @@
    "weight": "7 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/e08a9e6391ed802bce47868ea9ff0d43/3e28acc571c8138a106b20d3c102771b.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/e08a9e6391ed802bce47868ea9ff0d43/3e28acc571c8138a106b20d3c102771b.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/d0b0bbda2a0bd226ed78610aa8f8c722/e5f82028fd793c18075db35973cc700b.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Tan",
+   "altered": true,
+   "since": "November 2026",
+   "daysWithUs": 38,
+   "campus": "In a foster home",
+   "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -119,6 +275,17 @@
    "weight": "20 lb",
    "where": "At the shelter",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/00a5e1a82e8152536941ad03e2608426/5058625641335725f276b4098cf34363.png",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/00a5e1a82e8152536941ad03e2608426/5058625641335725f276b4098cf34363.png"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Cream/Brown",
+   "altered": true,
+   "since": "December 2026",
+   "daysWithUs": 5,
+   "campus": "Town Lake Animal Center",
+   "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -131,6 +298,21 @@
    "weight": "15 lb",
    "where": "At the shelter",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/bc4afa154c10cff174f0627f1065d263/f0773c9e8c99e9e4f771c9c7f8979c0e.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/bc4afa154c10cff174f0627f1065d263/f0773c9e8c99e9e4f771c9c7f8979c0e.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/ac416fe43c2fe9c3949c6ccfad56384e/335f4c080cf8de78e5cac721f709727a.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/23d2728b002721cf5f1b71fe1f6c01d3/d31869c29db4502f49028c4bc3c72262.jpg"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=dOxuyPuOym8"
+   ],
+   "traits": [],
+   "color": "White/Brown",
+   "altered": false,
+   "since": "November 2026",
+   "daysWithUs": 21,
+   "campus": "Transport Hub, Elgin",
+   "stage": "Adult",
    "bio": "Say hello to Brady, a charming Jack Russell Terrier with a wonderful personality and a whole lot of love to give. If you are looking for an all-around great companion who fits seamlessly into daily life, Brady is ready to steal your heart.\n\nBrady is the ultimate social butterfly. He is wonderfully friendly with everyone he meets\u2014adults, kids, and other dogs alike. With his easygoing, pleasant nature, he\u2019s just as happy making new friends at the park as he is hanging out with the whole family at home. He brings that classic, endearing Jack Russell spirit paired with a genuinely sweet temperament that makes him an absolute joy to be around.\n\nBecause he gets along so well with both people and pups, Brady would thrive in almost any loving household\u2014whether you have a busy family with kids, a resident dog looking for a buddy, or you\u2019re simply looking for a loyal sidekick for your daily walks and couch time.\n\nBrady is currently located at our Elgin transport hub. If you are interested in meeting him or have any questions, please email us at transporthub@austinpetsalive.org"
   },
   {
@@ -143,6 +325,21 @@
    "weight": "11 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/072b616b32436676bb4d7a8456b2e7ec/ac8ef9b17f158a527d4265a29b0334ab.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/072b616b32436676bb4d7a8456b2e7ec/ac8ef9b17f158a527d4265a29b0334ab.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/b1126675e567311b0c81b5a6d3b1a603/6402a5b43e6699588aeb8172851e37ae.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/c90d859272e145b6646fb7af972216c9/af115624d0d6b9d16d894f0af8d8aebb.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Housetrained"
+   ],
+   "color": "Red/Mahogany/White",
+   "altered": false,
+   "since": "October 2026",
+   "daysWithUs": 56,
+   "campus": "In a foster home",
+   "stage": "Adult",
    "bio": "Cinammon is a wonderful dog that loves to run around doing zoomies but also enjoys cuddling on the sofa! He gets along great with other dogs and has experience living with older kids. Cinnamon is currently recovering from an illness, and isn't ready to be around stranger dogs or dogs that are not up to date on their vaccines, so staying home for now is best."
   },
   {
@@ -155,6 +352,21 @@
    "weight": "10 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/93adcee015d0338fb3bc883b0041e464/3ceb46f089c98bec9bacb69466feb121.png",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/93adcee015d0338fb3bc883b0041e464/3ceb46f089c98bec9bacb69466feb121.png",
+    "https://new-s3.shelterluv.com/profile-pictures/3bc5f3c4cb3ea9b8b5a8a840bfde55a5/db088a977c224e8545f2b0d14439b6e3.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Good with Cats",
+    "Good with Dogs"
+   ],
+   "color": "Tan/White",
+   "altered": true,
+   "since": "September 2026",
+   "daysWithUs": 98,
+   "campus": "In a foster home",
+   "stage": "Senior",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -167,6 +379,21 @@
    "weight": "9 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/35d919bbbfa112cf80a38a829c8de8c5/8d3e6ca3dec953b2c9389d38b34c6789.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/35d919bbbfa112cf80a38a829c8de8c5/8d3e6ca3dec953b2c9389d38b34c6789.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/1b18d22ad5e39c3033bc0e6bda094304/7e23b403e7870d28f70a2f53aad3cd49.png",
+    "https://new-s3.shelterluv.com/profile-pictures/ce715bd4a3a61499e7bf9ec23e550d19/9ab6df536eaa41175ce427f5f1f5308e.png"
+   ],
+   "videos": [],
+   "traits": [
+    "Blind Dog"
+   ],
+   "color": "Apricot",
+   "altered": false,
+   "since": "October 2026",
+   "daysWithUs": 55,
+   "campus": "In a foster home",
+   "stage": "Senior",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -179,6 +406,19 @@
    "weight": "16 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/50ad6d5e50ff22d0be524db723885b68/0f197082c68ba5b5161f8efb121fa5ca.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/50ad6d5e50ff22d0be524db723885b68/0f197082c68ba5b5161f8efb121fa5ca.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Blind Dog"
+   ],
+   "color": "Cream",
+   "altered": true,
+   "since": "November 2026",
+   "daysWithUs": 34,
+   "campus": "In a foster home",
+   "stage": "Senior",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -191,6 +431,17 @@
    "weight": "7 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/d0e9c3c345655d34b4a2b53cf4c97a38/a2eea10532450b545b0340be2f4df0fe.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/d0e9c3c345655d34b4a2b53cf4c97a38/a2eea10532450b545b0340be2f4df0fe.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Black",
+   "altered": true,
+   "since": "November 2026",
+   "daysWithUs": 37,
+   "campus": "In a foster home",
+   "stage": "Senior",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -203,6 +454,32 @@
    "weight": "23 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/4972923bce90b8cf6c8bcb171aafae0a/bed4511162264ae61021cb97ecbf3944.png",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/4972923bce90b8cf6c8bcb171aafae0a/bed4511162264ae61021cb97ecbf3944.png",
+    "https://new-s3.shelterluv.com/profile-pictures/77b3b0f88b821e87bd59b717f9f743c5/e5fc6cf5891f38f503eb8ddf2324b7cc.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/516a2b0dc92da3f8d788985e097b2e5e/9f2542254e4a2611f35dc76678157693.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/c2a672c0011ebbd3b88ae7cd7ced52aa/41bf0b4da397954a0b568b418277492a.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/43c1a6a75c51ad7b8ebd66f13db0753c/c1ca4cda2827216b8608f14fd5509e65.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/3518139c077cf92cda9fc0b75aec0f04/081e41b6d9708dcd8ab3e507bf1cf5cc.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/2b9281185df5bfe515f462ab972cdc8e/e3252c1004b596ded0c04ba5ee76bff2.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/b7ecf533c089ec61391a1a897bdcc19f/a5db9b25190bb7193ad77b8c3c594939.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/813eb9bcd977fc358fb1ad40518ba144/85780108dc483ab6464619e147eb096d.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/31e10f1b1e7487ebb4c444733435354f/70ac3a5ddfa01e13c1b1721de95a252e.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/2b366190fbf7796edb42fefe613235d9/78dac2eaeabfc5478ddeb4c98b2c856d.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/33f716a23c0edb1ae68dd153e17195cf/5531c7e35df97b2eeb533afcaf13f2b7.jpg"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=f9KTvsOkOSk",
+    "https://www.youtube.com/watch?v=69vNKr7XvRE",
+    "https://www.youtube.com/watch?v=VxkoL8kDJ1o"
+   ],
+   "traits": [],
+   "color": "Grey/Black",
+   "altered": true,
+   "since": "May 2026",
+   "daysWithUs": 215,
+   "campus": "In a foster home",
+   "stage": "Senior",
    "bio": "Canna Lily (known as Cupcake in her foster home) first arrived at APA! after an emergency vet visit due to a blockage for urinary stones. Luckily she was treated quickly and is making leaps and bounds in her recovery!\n\nDue to her medical history, she will be eating a special diet to prevent future emergencies. Luckily this 12 year young dog is full of pep and spirit and you'd never guess she's a senior!! She LOVES her toys and will hilariously toss them around if there's no humans around to cater to her every whim.\n\nAs a lady of a certain age, she's pretty well decided that she likes to be the center of attention and will likely do best as the only pet in the home and with humans that will help her understand that it's okay to not have a favorite human.\n\nCanna Lily can't wait to continue her journey to health and happiness with you!"
   },
   {
@@ -215,6 +492,18 @@
    "weight": "8 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/fb7be46aeecf26457c05a581c8f78c17/f8f9a84837b59adc88ee64bb4ce22386.png",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/fb7be46aeecf26457c05a581c8f78c17/f8f9a84837b59adc88ee64bb4ce22386.png",
+    "https://new-s3.shelterluv.com/profile-pictures/f58c11ab291c03201d2ab64972a74601/1cf72e9ec33437fe1ba3bd9d9031feb5.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Brown",
+   "altered": true,
+   "since": "September 2026",
+   "daysWithUs": 81,
+   "campus": "In a foster home",
+   "stage": "Senior",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
@@ -227,6 +516,24 @@
    "weight": "16 lb",
    "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/970965ab9ba5cce1dee952eaaf81513c/8dd53f321e9bc2a70b53f0abe5f1b471.png",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/970965ab9ba5cce1dee952eaaf81513c/8dd53f321e9bc2a70b53f0abe5f1b471.png",
+    "https://new-s3.shelterluv.com/profile-pictures/cca98827c26769a101e1e8bb1ab34b75/a19384a73ff884a0cbbcc495691eb0c2.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/faf3763a0f46c14e79a7825ea37b6eda/17b45c576ec48dccaf12b2de0aa9c7d3.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/2bce560763da67ab3c216e3e37ab9ac5/075c14791d907c667b9827fc035cf7b6.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/bd5f20ee608f63ac992d4e8524adb735/dc7feaab826404f9df794b7d8efb4b5a.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/56636984c1205c3e5867318b9a39026b/0e9923a9d8f6b9ea051de8cd873c83f4.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/2390410053d5ce8e194fce2dd5a539bb/0e06d224299e0d71819511764b1b3cf5.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/604cb768c87541a339e1276a6b479462/2d0ead2878ffe05514d6c441a66a23b3.jpg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Fawn",
+   "altered": true,
+   "since": "August 2025",
+   "daysWithUs": 470,
+   "campus": "In a foster home",
+   "stage": "Senior",
    "bio": "At 16 years old, Sunshine Machine is the definition of a gentle old soul. With his soft curly coat, soulful eyes, and heart-melting cuddles, this poodle mix is a sweet reminder of how special senior dogs truly are.\n\nSunshine has been diagnosed with Cushing's Disease, and while it's a serious condition, he's shown some signs of improvement since starting treatment. His lab work came back mostly normal, which gives us hope\u2014but he\u2019s still navigating some bumps in the road. His body is adjusting to medication, and while it\u2019s helping with some symptoms (like frequent urination), it\u2019s also caused some difficult side effects\u2014nausea, vomiting, constipation, and a loss of appetite.\n\nRight now, Sunshine needs someone who can provide patient, loving care while he figures out what works best for his body. He is struggling with eating and may need to be force fed. It\u2019s a delicate balance\u2014but one filled with potential, if the right person can help him through this next stage of his journey.\n\nDespite it all, Sunshine Machine still lives up to his name. Once he\u2019s comfortable, he loves short walks, gentle play, and curling up right next to you for a snuggle. He has so much love left to give\u2014it just takes someone willing to slow down and walk alongside him."
   }
  ]

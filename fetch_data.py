@@ -16,20 +16,38 @@ SQL = """
 WITH d AS (
   SELECT animalInternalID, animalAID, TRIM(name) name, breed, sex, animalDoB,
          DATE_DIFF(CURRENT_DATE('America/Chicago'), animalDoB, MONTH) age_mo,
-         currentWeightPounds lbs, status, websiteMemo
+         currentWeightPounds lbs, status, websiteMemo, color, altered,
+         COALESCE(lastIntakeDate, arrivalDate) intake,
+         COALESCE(currentLocationTier1, '') loc1, COALESCE(currentLocationTier2, '') loc2
   FROM `apa-data-410213.shelterluv.Animals`
   WHERE species = 'Dog' AND deletedFromSL = false
     AND sizeGroup LIKE 'Small%'
     AND status LIKE 'Available%' AND status NOT LIKE '%Stray Hold%'
 ),
 p AS (
-  SELECT animalInternalID,
-         ARRAY_AGG(photoUrl ORDER BY createdAt DESC LIMIT 1)[SAFE_OFFSET(0)] photo
+  SELECT animalInternalID, ARRAY_AGG(photoUrl ORDER BY createdAt DESC) photos
   FROM `apa-data-410213.shelterluv.AnimalPhotos`
   WHERE animalInternalID IN (SELECT animalInternalID FROM d)
   GROUP BY 1
+),
+v AS (
+  SELECT animalInternalID, ARRAY_AGG(COALESCE(youtubeUrl, embedUrl) ORDER BY createdAt DESC) videos
+  FROM `apa-data-410213.shelterluv.AnimalVideos`
+  WHERE animalInternalID IN (SELECT animalInternalID FROM d)
+  GROUP BY 1
+),
+t AS (
+  -- public (website) attributes only; internal behavior/medical flags stay out
+  SELECT animalInternalID, ARRAY_AGG(DISTINCT TRIM(attributeName)) traits
+  FROM `apa-data-410213.shelterluv.AnimalAttributeHistory`
+  WHERE dateEnd IS NULL AND attributePublish
+    AND animalInternalID IN (SELECT animalInternalID FROM d)
+    AND attributeName NOT LIKE 'DIY Adoption%'
+  GROUP BY 1
 )
-SELECT d.*, p.photo FROM d LEFT JOIN p USING (animalInternalID)
+SELECT d.*, p.photos, v.videos, t.traits
+FROM d LEFT JOIN p USING (animalInternalID) LEFT JOIN v USING (animalInternalID)
+LEFT JOIN t USING (animalInternalID)
 """
 
 SMALL_BREEDS = re.compile(
@@ -47,6 +65,19 @@ LARGE_BREEDS = re.compile(
 
 PLACEHOLDER = re.compile(r"new to (Austin|APA)", re.I)
 GENERIC = "New to Austin Pets Alive! and ready to meet the family who will take them home."
+
+
+def campus(l1, l2, status):
+    if "Foster" in status:
+        return "In a foster home"
+    both = f"{l1} {l2}".lower()
+    if "elgin" in both or "th (" in both or "transport hub" in both:
+        return "Transport Hub, Elgin"
+    if "tarrytown" in both:
+        return "Tarrytown Adoption Center"
+    if "tlac" in both or "building" in both:
+        return "Town Lake Animal Center"
+    return "At the shelter"
 
 
 def age_label(mo):
@@ -69,7 +100,7 @@ def main():
                 continue
         elif not SMALL_BREEDS.search(r["breed"] or "") or LARGE_BREEDS.search(r["breed"] or ""):
             continue
-        if not r["photo"]:
+        if not r["photos"]:
             continue
         memo = (r["websiteMemo"] or "").strip()
         bio = GENERIC if (not memo or PLACEHOLDER.search(memo)) else memo
@@ -78,7 +109,16 @@ def main():
             "ageMonths": mo, "age": age_label(mo),
             "weight": f"{round(lbs)} lb" if lbs else "",
             "where": "In a foster home" if "Foster" in r["status"] else "At the shelter",
-            "photo": r["photo"], "bio": bio,
+            "photo": r["photos"][0], "photos": list(r["photos"])[:12],
+            "videos": [x for x in (r["videos"] or []) if x][:3],
+            "traits": sorted(r["traits"] or []),
+            "color": (r["color"] or "").strip(),
+            "altered": bool(r["altered"]),
+            "since": r["intake"].strftime("%B %Y") if r["intake"] else "",
+            "daysWithUs": (datetime.now(ZoneInfo("America/Chicago")).date() - r["intake"]).days if r["intake"] else None,
+            "campus": campus(r["loc1"], r["loc2"], r["status"]),
+            "stage": "Puppy" if (mo or 0) < 12 else ("Senior" if mo >= 96 else "Adult"),
+            "bio": bio,
         })
     dogs.sort(key=lambda d: (d["ageMonths"] is None, d["ageMonths"] or 0))
     out = {"updated": datetime.now(ZoneInfo("America/Chicago")).strftime("%B %-d, %Y at %-I:%M %p"),
