@@ -1,5 +1,5 @@
 {
- "updated": "December 12, 2026 at 3:43 PM",
+ "updated": "December 12, 2026 at 4:13 PM",
  "dogs": [
   {
    "id": "199986",
@@ -273,7 +273,7 @@
    "ageMonths": 53,
    "age": "4 years",
    "weight": "20 lb",
-   "where": "At the shelter",
+   "where": "In a foster home",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/00a5e1a82e8152536941ad03e2608426/5058625641335725f276b4098cf34363.png",
    "photos": [
     "https://new-s3.shelterluv.com/profile-pictures/00a5e1a82e8152536941ad03e2608426/5058625641335725f276b4098cf34363.png"
@@ -284,7 +284,7 @@
    "altered": true,
    "since": "December 2026",
    "daysWithUs": 5,
-   "campus": "Town Lake Animal Center",
+   "campus": "In a foster home",
    "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
