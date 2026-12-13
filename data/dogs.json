@@ -1,5 +1,5 @@
 {
- "updated": "December 13, 2026 at 11:46 AM",
+ "updated": "December 13, 2026 at 12:16 PM",
  "dogs": [
   {
    "id": "199986",
@@ -176,43 +176,6 @@
    "altered": true,
    "since": "November 2026",
    "daysWithUs": 26,
-   "campus": "In a foster home",
-   "stage": "Adult",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
-  },
-  {
-   "id": "199174",
-   "name": "Franky",
-   "breed": "Chihuahua/Mixed Breed (Small)",
-   "sex": "Male",
-   "ageMonths": 38,
-   "age": "3 years",
-   "weight": "11 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/950a595b6a9dfa66d2720f7054b26497/bb11bd79037be499fffe2eb0bd1255aa.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/950a595b6a9dfa66d2720f7054b26497/bb11bd79037be499fffe2eb0bd1255aa.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/4982285599baff177adaf56b96de303e/77dba47d1073940ec01a77ed9703b396.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/d1248fc9660b9feb7861aa2ebd101bdd/5551a9fec3073cffe002a77c23f44f3b.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/c784dc80dd9ee208492c0baad5ba1215/37bc08d9446da96a4a51a5f87d188cf7.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/dc11394938c2bfdd8943e6651e48983b/61618f9ea84f37f3cb487585d3389f4c.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/e1968252792b4a249899eb214eea35ae/7d2dc3b3d693bce3e027794880bb95b3.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/ea55f740e90089aa8a5b619c335278b3/d7fb4f2eae43e23824fd983785f58836.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/8f4eddfbfb9a1b66c13e3dd15e822ba1/72ea168e673c48442ca825f3d989b3ed.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/c416a8c4f800cd0cc79abc896e1211e4/5e32cd44ba5b65eb0c6dc71ea2b02207.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/9d055f97a284097a2017af05fd9b3ba4/df6550ef67c13a0562599fd43c1af08f.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/9844df2ec70fccb14f61ccbd1c8901b4/42be33aaf47693955d02bc46378f71d6.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/56ca764b963f68b58346d51481290805/c4af286a7f6643fe1c0d585035e79a6d.jpg"
-   ],
-   "videos": [],
-   "traits": [
-    "Good with Dogs",
-    "Housetrained"
-   ],
-   "color": "White",
-   "altered": false,
-   "since": "October 2026",
-   "daysWithUs": 53,
    "campus": "In a foster home",
    "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
