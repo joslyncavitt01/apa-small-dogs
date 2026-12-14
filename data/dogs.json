@@ -1,5 +1,5 @@
 {
- "updated": "December 14, 2026 at 3:48 PM",
+ "updated": "December 14, 2026 at 4:18 PM",
  "dogs": [
   {
    "id": "199986",
@@ -23,6 +23,38 @@
    "campus": "In a foster home",
    "stage": "Puppy",
    "bio": "Meet Jed, a tiny little guy who is just starting to discover how big and wonderful the world can be! At this tender stage of life, every squeaky toy, sunny patch on the floor, and gentle belly rub is a brand-new adventure. Jed is looking for a patient, loving home ready to show him the ropes, celebrate all his puppy milestones, and give him a cozy spot to curl up after a busy day of exploring. If you're ready to raise a loyal best friend from the ground up, Jed is ready to grow right alongside you."
+  },
+  {
+   "id": "200264",
+   "name": "Bailey",
+   "breed": "Dachshund/Terrier",
+   "sex": "Female",
+   "ageMonths": 4,
+   "age": "4 months",
+   "weight": "5 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/bb4c4f960a8a754c455ec6eba2c8fd81/15aa640754497c36716343ebd9d48bfe.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/bb4c4f960a8a754c455ec6eba2c8fd81/15aa640754497c36716343ebd9d48bfe.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/9e1cc815f85da2c7694787cc4cf329e7/5cdf946039c3b59427ca23a2b58e020b.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/e68bfa0a0db0c2aa2f74904b0d07d98d/30de7ddee7cf54974cd5c512b4bc26ff.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/4e923b6b86f70aaa3fa3090af3a59602/1aa7e6abcd32c2d565e185d23d2f16a5.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/6152e264f5435bf705f9fdd5c1985efd/abda227fd79c56332bed62e0078e2ee7.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/e837a6b71368810e02ce9e5f341cc4f2/d7d772d93a5a0ac934acac48bd858df8.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/b538445b61ef28adb5e8b79ae86bbea1/30052bf9760d9d601ff86b12b8457113.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/0ec2d38506cbede80144ce7af67e4080/9ab6b0bbf34c03a29493342db9c95af4.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Foster Needed - Urgent"
+   ],
+   "color": "Tan/White",
+   "altered": true,
+   "since": "December 2026",
+   "daysWithUs": 0,
+   "campus": "At the shelter",
+   "stage": "Puppy",
+   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
    "id": "199462",
