@@ -1,5 +1,5 @@
 {
- "updated": "December 15, 2026 at 3:44 PM",
+ "updated": "December 15, 2026 at 4:14 PM",
  "dogs": [
   {
    "id": "200266",
@@ -147,6 +147,31 @@
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
+   "id": "200293",
+   "name": "Lumos",
+   "breed": "Chihuahua, Short Coat/Mixed Breed (Small)",
+   "sex": "Female",
+   "ageMonths": 9,
+   "age": "9 months",
+   "weight": "10 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/53f6f06962ec228f094ea6e5f7dbe642/aed60e9efa3f8e554c48825a980055b5.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/53f6f06962ec228f094ea6e5f7dbe642/aed60e9efa3f8e554c48825a980055b5.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Foster Needed - Rescue Pull"
+   ],
+   "color": "Tan",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 0,
+   "campus": "Town Lake Animal Center",
+   "stage": "Puppy",
+   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
+  },
+  {
    "id": "199462",
    "name": "Father",
    "breed": "Schnauzer, Miniature/Mix",
@@ -177,36 +202,6 @@
    "campus": "In a foster home",
    "stage": "Adult",
    "bio": "Meet Father, a cheerful, affectionate, and gentle little dynamo with a DNA mix that practically guarantees a big personality in a small package\u201428% Shih Tzu, 21% Miniature Schnauzer, 17% Pomeranian, 17% Toy Poodle, and 17% Chihuahua! With five classic companion breeds rolled into one, this sweet boy is full of charm, zoomies, and love for his people.\n\nFather is an active, athletic, and joyful guy who loves stretching his legs with yard zoomies and soaking up all the attention, belly rubs, and brushing he can get. Once he settles in, he\u2019s a true people-lover who greets everyone with a fast tail wag, already knows how to sit for treats, and takes snacks gently from your hand. After just a short time in a foster home, he\u2019s already started filling out and blossoming into a devoted little shadow who wants to be right where his humans are.\n\nSetting Father Up for Success\nKeeping greetings low-key and soft approaches will will make all the difference in Father's confidence building. \n\nYard & leash progress: He loves having space to run and mostly does his potty business outdoors when off-leash in a yard. He\u2019s already making great strides with leash walking. He does best with patient encouragement and treats.\n\nCompany & routine: Father sleeps nicely in his crate at night, though he sometimes gets lonely  and would benefit from having a friendly resident dog around! He warmed up nicely to the resident dog in his foster home and may enjoy a confident canine buddy to show him the ropes.\n\nIf you\u2019re looking for a lively, treat-motivated, and endlessly affectionate sidekick who will make you laugh with his yard zoomies and melt for ear scratches, Father is ready to find his forever home! \n\nInquire today to meet this sweet boy!"
-  },
-  {
-   "id": "199349",
-   "name": "Peanut",
-   "breed": "Retriever, Labrador",
-   "sex": "Female",
-   "ageMonths": 20,
-   "age": "1 year",
-   "weight": "22 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/5d4b264e53a05c6b479eceae82646149/8487e3f9a4b308ce23ed7231ad83df60.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/5d4b264e53a05c6b479eceae82646149/8487e3f9a4b308ce23ed7231ad83df60.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/3c80d2faa3a56b98d6b56594a4e43176/80a970b0e7a387030fa643ae672b4e72.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/1119b7e095c8af37a83ccf3f57b8b760/eb4feb9dc12e64acf294ffd7af9e2746.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/a251b5febde1034bf649296e84fc11e1/4b6806eed33547eb0aad6177eff58786.JPG",
-    "https://new-s3.shelterluv.com/profile-pictures/847b2720ced5bb9528cdf33f61c358f8/61978e71842c679c983e0ba2db431dae.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/6a64478c51bb7b97cd1b62c55ba5100f/eb2da1d355d1ebeff5b410ef1a3d01a5.jpg"
-   ],
-   "videos": [],
-   "traits": [
-    "Crate-Trained"
-   ],
-   "color": "Tan",
-   "altered": false,
-   "since": "November 2026",
-   "daysWithUs": 37,
-   "campus": "In a foster home",
-   "stage": "Adult",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
    "id": "193089",
@@ -243,6 +238,36 @@
    "campus": "In a foster home",
    "stage": "Adult",
    "bio": "Pip is a very curious and super playful dog, he loves to play fetch and will bring the toy of his daily choice (he rotates through all of them) to throw it for him, we haven't discovered what is the maximum amount of time he can do it for, he has quite the stamina. He loves going on walks and does not pull the leash, he can spend a long time in just one spot sniffing and carefully exploring. He is super motivated by food, and if he can see his food on the counter, he will constantly stare at it. \nOnce he warms up to people, he is very affectionate and gets quickly attached. He loves to snuggle, and just be close to people, but his safe space is his little dog bed, he will climb in when it is time to go to sleep or whenever he wants to take a nap during the day."
+  },
+  {
+   "id": "199349",
+   "name": "Peanut",
+   "breed": "Retriever, Labrador",
+   "sex": "Female",
+   "ageMonths": 20,
+   "age": "1 year",
+   "weight": "22 lb",
+   "where": "In a foster home",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/5d4b264e53a05c6b479eceae82646149/8487e3f9a4b308ce23ed7231ad83df60.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/5d4b264e53a05c6b479eceae82646149/8487e3f9a4b308ce23ed7231ad83df60.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/3c80d2faa3a56b98d6b56594a4e43176/80a970b0e7a387030fa643ae672b4e72.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/1119b7e095c8af37a83ccf3f57b8b760/eb4feb9dc12e64acf294ffd7af9e2746.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/a251b5febde1034bf649296e84fc11e1/4b6806eed33547eb0aad6177eff58786.JPG",
+    "https://new-s3.shelterluv.com/profile-pictures/847b2720ced5bb9528cdf33f61c358f8/61978e71842c679c983e0ba2db431dae.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/6a64478c51bb7b97cd1b62c55ba5100f/eb2da1d355d1ebeff5b410ef1a3d01a5.jpg"
+   ],
+   "videos": [],
+   "traits": [
+    "Crate-Trained"
+   ],
+   "color": "Tan",
+   "altered": false,
+   "since": "November 2026",
+   "daysWithUs": 37,
+   "campus": "In a foster home",
+   "stage": "Adult",
+   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
    "id": "199290",
@@ -350,6 +375,31 @@
    "since": "December 2026",
    "daysWithUs": 14,
    "campus": "In a foster home",
+   "stage": "Adult",
+   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
+  },
+  {
+   "id": "200286",
+   "name": "Yarrow",
+   "breed": "Pinscher, Miniature/Mixed Breed (Medium)",
+   "sex": "Female",
+   "ageMonths": 48,
+   "age": "4 years",
+   "weight": "20 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/d9c6c5856ac4e9e5cb6e184d6bc39235/6668abc10f4ffd8aaa84cc22b979e190.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/d9c6c5856ac4e9e5cb6e184d6bc39235/6668abc10f4ffd8aaa84cc22b979e190.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Foster Needed - Rescue Pull"
+   ],
+   "color": "Tan/Brown",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 0,
+   "campus": "Town Lake Animal Center",
    "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
