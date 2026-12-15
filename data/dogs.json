@@ -1,5 +1,5 @@
 {
- "updated": "December 14, 2026 at 7:49 PM",
+ "updated": "December 14, 2026 at 8:19 PM",
  "dogs": [
   {
    "id": "199986",
@@ -31,7 +31,7 @@
    "sex": "Female",
    "ageMonths": 4,
    "age": "4 months",
-   "weight": "5 lb",
+   "weight": "8 lb",
    "where": "At the shelter",
    "photo": "https://new-s3.shelterluv.com/profile-pictures/bb4c4f960a8a754c455ec6eba2c8fd81/15aa640754497c36716343ebd9d48bfe.jpeg",
    "photos": [
@@ -54,7 +54,7 @@
    "daysWithUs": 0,
    "campus": "At the shelter",
    "stage": "Puppy",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
+   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
   },
   {
    "id": "199462",
@@ -213,6 +213,30 @@
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
+   "id": "199984",
+   "name": "Tiny Tim",
+   "breed": "Griffon, Brussels",
+   "sex": "Male",
+   "ageMonths": 48,
+   "age": "4 years",
+   "weight": "11 lb",
+   "where": "In a foster home",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/6a3d259a8a0d07212a9fa0f3c79b9dbe/76e9dbe252dcd9f56b504f9fd95c8fa0.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/6a3d259a8a0d07212a9fa0f3c79b9dbe/76e9dbe252dcd9f56b504f9fd95c8fa0.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/6278ce4c57044944c2dcb88892fd4898/2053b650e76063862f7e9ec005202f73.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Tan",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 13,
+   "campus": "In a foster home",
+   "stage": "Adult",
+   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
+  },
+  {
    "id": "199980",
    "name": "Winter Warlock",
    "breed": "Cattle Dog, Australian (Blue Heeler)/Pointer",
@@ -232,30 +256,6 @@
    "videos": [],
    "traits": [],
    "color": "White/Black",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 13,
-   "campus": "In a foster home",
-   "stage": "Adult",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
-  },
-  {
-   "id": "199984",
-   "name": "Tiny Tim",
-   "breed": "Griffon, Brussels",
-   "sex": "Male",
-   "ageMonths": 48,
-   "age": "4 years",
-   "weight": "11 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/6a3d259a8a0d07212a9fa0f3c79b9dbe/76e9dbe252dcd9f56b504f9fd95c8fa0.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/6a3d259a8a0d07212a9fa0f3c79b9dbe/76e9dbe252dcd9f56b504f9fd95c8fa0.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/6278ce4c57044944c2dcb88892fd4898/2053b650e76063862f7e9ec005202f73.jpeg"
-   ],
-   "videos": [],
-   "traits": [],
-   "color": "Tan",
    "altered": false,
    "since": "December 2026",
    "daysWithUs": 13,
