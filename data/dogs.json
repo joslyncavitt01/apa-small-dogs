@@ -1,5 +1,5 @@
 {
- "updated": "December 15, 2026 at 4:44 PM",
+ "updated": "December 15, 2026 at 5:14 PM",
  "dogs": [
   {
    "id": "200266",
@@ -328,29 +328,27 @@
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
-   "id": "199980",
-   "name": "Winter Warlock",
-   "breed": "Cattle Dog, Australian (Blue Heeler)/Pointer",
+   "id": "200286",
+   "name": "Yarrow",
+   "breed": "Pinscher, Miniature/Mixed Breed (Medium)",
    "sex": "Female",
    "ageMonths": 48,
    "age": "4 years",
-   "weight": "24 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/0fec7b7edfbdc23a1503aefed70c658a/afbf14f49adc4d5ab2dd93b86fb5fa56.jpeg",
+   "weight": "20 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/d9c6c5856ac4e9e5cb6e184d6bc39235/6668abc10f4ffd8aaa84cc22b979e190.jpeg",
    "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/0fec7b7edfbdc23a1503aefed70c658a/afbf14f49adc4d5ab2dd93b86fb5fa56.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/02221834b8f26dba212d4450af483041/66aab7b88200e0337c2b5406c251eddc.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/56aa86a5ddb03d9b499f50beef3135ce/f2d6891bfddf76333d7d84a985995474.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/f48ded5c3c0b415362c16787c83867c5/d88054c02bdb16b21c8041332da03b6a.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/dd07368899b5979e74e5a1d69862b46f/704dfa536c16a66273b6c0d764dcd5a2.jpeg"
+    "https://new-s3.shelterluv.com/profile-pictures/d9c6c5856ac4e9e5cb6e184d6bc39235/6668abc10f4ffd8aaa84cc22b979e190.jpeg"
    ],
    "videos": [],
-   "traits": [],
-   "color": "White/Black",
+   "traits": [
+    "Foster Needed - Rescue Pull"
+   ],
+   "color": "Tan/Brown",
    "altered": false,
    "since": "December 2026",
-   "daysWithUs": 14,
-   "campus": "In a foster home",
+   "daysWithUs": 0,
+   "campus": "Town Lake Animal Center",
    "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
@@ -379,27 +377,29 @@
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
-   "id": "200286",
-   "name": "Yarrow",
-   "breed": "Pinscher, Miniature/Mixed Breed (Medium)",
+   "id": "199980",
+   "name": "Winter Warlock",
+   "breed": "Cattle Dog, Australian (Blue Heeler)/Pointer",
    "sex": "Female",
    "ageMonths": 48,
    "age": "4 years",
-   "weight": "20 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/d9c6c5856ac4e9e5cb6e184d6bc39235/6668abc10f4ffd8aaa84cc22b979e190.jpeg",
+   "weight": "24 lb",
+   "where": "In a foster home",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/0fec7b7edfbdc23a1503aefed70c658a/afbf14f49adc4d5ab2dd93b86fb5fa56.jpeg",
    "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/d9c6c5856ac4e9e5cb6e184d6bc39235/6668abc10f4ffd8aaa84cc22b979e190.jpeg"
+    "https://new-s3.shelterluv.com/profile-pictures/0fec7b7edfbdc23a1503aefed70c658a/afbf14f49adc4d5ab2dd93b86fb5fa56.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/02221834b8f26dba212d4450af483041/66aab7b88200e0337c2b5406c251eddc.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/56aa86a5ddb03d9b499f50beef3135ce/f2d6891bfddf76333d7d84a985995474.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/f48ded5c3c0b415362c16787c83867c5/d88054c02bdb16b21c8041332da03b6a.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/dd07368899b5979e74e5a1d69862b46f/704dfa536c16a66273b6c0d764dcd5a2.jpeg"
    ],
    "videos": [],
-   "traits": [
-    "Foster Needed - Rescue Pull"
-   ],
-   "color": "Tan/Brown",
+   "traits": [],
+   "color": "White/Black",
    "altered": false,
    "since": "December 2026",
-   "daysWithUs": 0,
-   "campus": "Town Lake Animal Center",
+   "daysWithUs": 14,
+   "campus": "In a foster home",
    "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
