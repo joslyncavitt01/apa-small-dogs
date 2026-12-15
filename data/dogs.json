@@ -1,36 +1,6 @@
 {
- "updated": "December 15, 2026 at 1:44 PM",
+ "updated": "December 15, 2026 at 2:14 PM",
  "dogs": [
-  {
-   "id": "200265",
-   "name": "Tilly",
-   "breed": "Terrier/Dachshund",
-   "sex": "Female",
-   "ageMonths": 2,
-   "age": "2 months",
-   "weight": "4 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/e9155c520d7d83ce94b7613905da244b/b0a2493d9d0281d19a6fcd3c0efcee3f.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/e9155c520d7d83ce94b7613905da244b/b0a2493d9d0281d19a6fcd3c0efcee3f.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/d6a670c2d28b61ab52e9183ebfe4753e/cb49064fe62854c2133196d0b2c3cffc.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/99f7717d06a56cfe1838fbbde7ed5492/95f76deb6e039a7dd7d4b127cc12c3c0.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/c967deee5b336a62915161d4edab76d5/dc3d45eb7221545304d02ca35423d96b.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/500de3dff24f33b96985777c581ef8ac/7cd9f4f4e23c4dc51314d1b8ba892b1b.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/43d1f8e36b3eb8e9d97b30172e239c3f/e16f3b1372d80d3ae3b799c78b8b37cb.jpeg"
-   ],
-   "videos": [],
-   "traits": [
-    "Foster Needed - Urgent"
-   ],
-   "color": "Tan",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 1,
-   "campus": "At the shelter",
-   "stage": "Puppy",
-   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
-  },
   {
    "id": "200266",
    "name": "Snickerdoodle",
@@ -81,6 +51,36 @@
    "campus": "In a foster home",
    "stage": "Puppy",
    "bio": "Meet Jed, a tiny little guy who is just starting to discover how big and wonderful the world can be! At this tender stage of life, every squeaky toy, sunny patch on the floor, and gentle belly rub is a brand-new adventure. Jed is looking for a patient, loving home ready to show him the ropes, celebrate all his puppy milestones, and give him a cozy spot to curl up after a busy day of exploring. If you're ready to raise a loyal best friend from the ground up, Jed is ready to grow right alongside you."
+  },
+  {
+   "id": "200265",
+   "name": "Tilly",
+   "breed": "Terrier/Dachshund",
+   "sex": "Female",
+   "ageMonths": 2,
+   "age": "2 months",
+   "weight": "4 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/e9155c520d7d83ce94b7613905da244b/b0a2493d9d0281d19a6fcd3c0efcee3f.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/e9155c520d7d83ce94b7613905da244b/b0a2493d9d0281d19a6fcd3c0efcee3f.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/d6a670c2d28b61ab52e9183ebfe4753e/cb49064fe62854c2133196d0b2c3cffc.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/99f7717d06a56cfe1838fbbde7ed5492/95f76deb6e039a7dd7d4b127cc12c3c0.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/c967deee5b336a62915161d4edab76d5/dc3d45eb7221545304d02ca35423d96b.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/500de3dff24f33b96985777c581ef8ac/7cd9f4f4e23c4dc51314d1b8ba892b1b.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/43d1f8e36b3eb8e9d97b30172e239c3f/e16f3b1372d80d3ae3b799c78b8b37cb.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Foster Needed - Urgent"
+   ],
+   "color": "Tan",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 1,
+   "campus": "At the shelter",
+   "stage": "Puppy",
+   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
   },
   {
    "id": "200264",
@@ -301,30 +301,6 @@
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
-   "id": "199984",
-   "name": "Tiny Tim",
-   "breed": "Griffon, Brussels",
-   "sex": "Male",
-   "ageMonths": 48,
-   "age": "4 years",
-   "weight": "11 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/6a3d259a8a0d07212a9fa0f3c79b9dbe/76e9dbe252dcd9f56b504f9fd95c8fa0.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/6a3d259a8a0d07212a9fa0f3c79b9dbe/76e9dbe252dcd9f56b504f9fd95c8fa0.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/6278ce4c57044944c2dcb88892fd4898/2053b650e76063862f7e9ec005202f73.jpeg"
-   ],
-   "videos": [],
-   "traits": [],
-   "color": "Tan",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 14,
-   "campus": "In a foster home",
-   "stage": "Adult",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
-  },
-  {
    "id": "199980",
    "name": "Winter Warlock",
    "breed": "Cattle Dog, Australian (Blue Heeler)/Pointer",
@@ -344,6 +320,30 @@
    "videos": [],
    "traits": [],
    "color": "White/Black",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 14,
+   "campus": "In a foster home",
+   "stage": "Adult",
+   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
+  },
+  {
+   "id": "199984",
+   "name": "Tiny Tim",
+   "breed": "Griffon, Brussels",
+   "sex": "Male",
+   "ageMonths": 48,
+   "age": "4 years",
+   "weight": "11 lb",
+   "where": "In a foster home",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/6a3d259a8a0d07212a9fa0f3c79b9dbe/76e9dbe252dcd9f56b504f9fd95c8fa0.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/6a3d259a8a0d07212a9fa0f3c79b9dbe/76e9dbe252dcd9f56b504f9fd95c8fa0.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/6278ce4c57044944c2dcb88892fd4898/2053b650e76063862f7e9ec005202f73.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Tan",
    "altered": false,
    "since": "December 2026",
    "daysWithUs": 14,
