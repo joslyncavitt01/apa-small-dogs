@@ -1,5 +1,5 @@
 {
- "updated": "December 15, 2026 at 5:14 PM",
+ "updated": "December 15, 2026 at 8:20 PM",
  "dogs": [
   {
    "id": "200266",
@@ -122,31 +122,6 @@
    "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
   },
   {
-   "id": "200295",
-   "name": "Nox",
-   "breed": "Chihuahua, Short Coat/Mixed Breed (Small)",
-   "sex": "Male",
-   "ageMonths": 9,
-   "age": "9 months",
-   "weight": "10 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/9390c490f83fdf0c0645195d132932b0/be394f099a9a7b8472c628a0e7c85c0e.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/9390c490f83fdf0c0645195d132932b0/be394f099a9a7b8472c628a0e7c85c0e.jpeg"
-   ],
-   "videos": [],
-   "traits": [
-    "Foster Needed - Rescue Pull"
-   ],
-   "color": "Black",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 0,
-   "campus": "Town Lake Animal Center",
-   "stage": "Puppy",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
-  },
-  {
    "id": "200293",
    "name": "Lumos",
    "breed": "Chihuahua, Short Coat/Mixed Breed (Small)",
@@ -160,14 +135,35 @@
     "https://new-s3.shelterluv.com/profile-pictures/53f6f06962ec228f094ea6e5f7dbe642/aed60e9efa3f8e554c48825a980055b5.jpeg"
    ],
    "videos": [],
-   "traits": [
-    "Foster Needed - Rescue Pull"
-   ],
+   "traits": [],
    "color": "Tan",
    "altered": false,
    "since": "December 2026",
    "daysWithUs": 0,
-   "campus": "Town Lake Animal Center",
+   "campus": "Tarrytown Adoption Center",
+   "stage": "Puppy",
+   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
+  },
+  {
+   "id": "200295",
+   "name": "Nox",
+   "breed": "Chihuahua, Short Coat/Mixed Breed (Small)",
+   "sex": "Male",
+   "ageMonths": 9,
+   "age": "9 months",
+   "weight": "10 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/9390c490f83fdf0c0645195d132932b0/be394f099a9a7b8472c628a0e7c85c0e.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/9390c490f83fdf0c0645195d132932b0/be394f099a9a7b8472c628a0e7c85c0e.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Black",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 0,
+   "campus": "Tarrytown Adoption Center",
    "stage": "Puppy",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
@@ -328,27 +324,29 @@
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
-   "id": "200286",
-   "name": "Yarrow",
-   "breed": "Pinscher, Miniature/Mixed Breed (Medium)",
+   "id": "199980",
+   "name": "Winter Warlock",
+   "breed": "Cattle Dog, Australian (Blue Heeler)/Pointer",
    "sex": "Female",
    "ageMonths": 48,
    "age": "4 years",
-   "weight": "20 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/d9c6c5856ac4e9e5cb6e184d6bc39235/6668abc10f4ffd8aaa84cc22b979e190.jpeg",
+   "weight": "24 lb",
+   "where": "In a foster home",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/0fec7b7edfbdc23a1503aefed70c658a/afbf14f49adc4d5ab2dd93b86fb5fa56.jpeg",
    "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/d9c6c5856ac4e9e5cb6e184d6bc39235/6668abc10f4ffd8aaa84cc22b979e190.jpeg"
+    "https://new-s3.shelterluv.com/profile-pictures/0fec7b7edfbdc23a1503aefed70c658a/afbf14f49adc4d5ab2dd93b86fb5fa56.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/02221834b8f26dba212d4450af483041/66aab7b88200e0337c2b5406c251eddc.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/56aa86a5ddb03d9b499f50beef3135ce/f2d6891bfddf76333d7d84a985995474.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/f48ded5c3c0b415362c16787c83867c5/d88054c02bdb16b21c8041332da03b6a.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/dd07368899b5979e74e5a1d69862b46f/704dfa536c16a66273b6c0d764dcd5a2.jpeg"
    ],
    "videos": [],
-   "traits": [
-    "Foster Needed - Rescue Pull"
-   ],
-   "color": "Tan/Brown",
+   "traits": [],
+   "color": "White/Black",
    "altered": false,
    "since": "December 2026",
-   "daysWithUs": 0,
-   "campus": "Town Lake Animal Center",
+   "daysWithUs": 14,
+   "campus": "In a foster home",
    "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
@@ -377,29 +375,25 @@
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
-   "id": "199980",
-   "name": "Winter Warlock",
-   "breed": "Cattle Dog, Australian (Blue Heeler)/Pointer",
+   "id": "200286",
+   "name": "Yarrow",
+   "breed": "Pinscher, Miniature/Mixed Breed (Medium)",
    "sex": "Female",
    "ageMonths": 48,
    "age": "4 years",
-   "weight": "24 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/0fec7b7edfbdc23a1503aefed70c658a/afbf14f49adc4d5ab2dd93b86fb5fa56.jpeg",
+   "weight": "20 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/d9c6c5856ac4e9e5cb6e184d6bc39235/6668abc10f4ffd8aaa84cc22b979e190.jpeg",
    "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/0fec7b7edfbdc23a1503aefed70c658a/afbf14f49adc4d5ab2dd93b86fb5fa56.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/02221834b8f26dba212d4450af483041/66aab7b88200e0337c2b5406c251eddc.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/56aa86a5ddb03d9b499f50beef3135ce/f2d6891bfddf76333d7d84a985995474.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/f48ded5c3c0b415362c16787c83867c5/d88054c02bdb16b21c8041332da03b6a.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/dd07368899b5979e74e5a1d69862b46f/704dfa536c16a66273b6c0d764dcd5a2.jpeg"
+    "https://new-s3.shelterluv.com/profile-pictures/d9c6c5856ac4e9e5cb6e184d6bc39235/6668abc10f4ffd8aaa84cc22b979e190.jpeg"
    ],
    "videos": [],
    "traits": [],
-   "color": "White/Black",
+   "color": "Tan/Brown",
    "altered": false,
    "since": "December 2026",
-   "daysWithUs": 14,
-   "campus": "In a foster home",
+   "daysWithUs": 0,
+   "campus": "Town Lake Animal Center",
    "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
@@ -412,12 +406,17 @@
    "age": "4 years",
    "weight": "7 lb",
    "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/e08a9e6391ed802bce47868ea9ff0d43/3e28acc571c8138a106b20d3c102771b.jpeg",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/bfa29245ad54aa297d47589d3e29c5bd/246b9b166e7e595cb5139dc5ed260077.jpeg",
    "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/bfa29245ad54aa297d47589d3e29c5bd/246b9b166e7e595cb5139dc5ed260077.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/6e5320fef07881aee333e944f7bf5565/b2042fa1d76b0b0f20e161ff946132d6.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/80aa76669c18e04f3e72d501e2001f4c/3ee4fb183494a11df3831ac84faa564f.jpeg",
     "https://new-s3.shelterluv.com/profile-pictures/e08a9e6391ed802bce47868ea9ff0d43/3e28acc571c8138a106b20d3c102771b.jpeg",
     "https://new-s3.shelterluv.com/profile-pictures/d0b0bbda2a0bd226ed78610aa8f8c722/e5f82028fd793c18075db35973cc700b.jpeg"
    ],
-   "videos": [],
+   "videos": [
+    "https://www.youtube.com/watch?v=J0mQgpr403I"
+   ],
    "traits": [],
    "color": "Tan",
    "altered": true,
