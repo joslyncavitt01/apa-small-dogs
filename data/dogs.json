@@ -1,34 +1,6 @@
 {
- "updated": "December 16, 2026 at 12:43 PM",
+ "updated": "December 16, 2026 at 1:13 PM",
  "dogs": [
-  {
-   "id": "200266",
-   "name": "Snickerdoodle",
-   "breed": "Dachshund/Mixed Breed (Small)",
-   "sex": "Female",
-   "ageMonths": 2,
-   "age": "2 months",
-   "weight": "6 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/a57c1797bf6f9fb4acd765cfc6999f12/1d286d93b94a1f8811726da190233001.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/a57c1797bf6f9fb4acd765cfc6999f12/1d286d93b94a1f8811726da190233001.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/0f6d5753d94a493bbbc87220f7b0e9c4/e87af4edfb3f501fd8ca5217f0557b38.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/cf15e3669a543c0bc9c049a81bd76330/dd653e381b5fe86a3a3c51b1e55dd802.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/2ea30301214d2fda0c417a129b7a554b/3a62ae86f15a453797420196649b4b8b.jpeg"
-   ],
-   "videos": [],
-   "traits": [
-    "Foster Needed - Urgent"
-   ],
-   "color": "Tan",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 2,
-   "campus": "At the shelter",
-   "stage": "Puppy",
-   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
-  },
   {
    "id": "200265",
    "name": "Tilly",
@@ -46,6 +18,34 @@
     "https://new-s3.shelterluv.com/profile-pictures/c967deee5b336a62915161d4edab76d5/dc3d45eb7221545304d02ca35423d96b.jpeg",
     "https://new-s3.shelterluv.com/profile-pictures/500de3dff24f33b96985777c581ef8ac/7cd9f4f4e23c4dc51314d1b8ba892b1b.jpg",
     "https://new-s3.shelterluv.com/profile-pictures/43d1f8e36b3eb8e9d97b30172e239c3f/e16f3b1372d80d3ae3b799c78b8b37cb.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Foster Needed - Urgent"
+   ],
+   "color": "Tan",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 2,
+   "campus": "At the shelter",
+   "stage": "Puppy",
+   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
+  },
+  {
+   "id": "200266",
+   "name": "Snickerdoodle",
+   "breed": "Dachshund/Mixed Breed (Small)",
+   "sex": "Female",
+   "ageMonths": 2,
+   "age": "2 months",
+   "weight": "6 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/a57c1797bf6f9fb4acd765cfc6999f12/1d286d93b94a1f8811726da190233001.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/a57c1797bf6f9fb4acd765cfc6999f12/1d286d93b94a1f8811726da190233001.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/0f6d5753d94a493bbbc87220f7b0e9c4/e87af4edfb3f501fd8ca5217f0557b38.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/cf15e3669a543c0bc9c049a81bd76330/dd653e381b5fe86a3a3c51b1e55dd802.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/2ea30301214d2fda0c417a129b7a554b/3a62ae86f15a453797420196649b4b8b.jpeg"
    ],
    "videos": [],
    "traits": [
@@ -122,29 +122,6 @@
    "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
   },
   {
-   "id": "200293",
-   "name": "Lumos",
-   "breed": "Chihuahua, Short Coat/Mixed Breed (Small)",
-   "sex": "Female",
-   "ageMonths": 9,
-   "age": "9 months",
-   "weight": "10 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/53f6f06962ec228f094ea6e5f7dbe642/aed60e9efa3f8e554c48825a980055b5.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/53f6f06962ec228f094ea6e5f7dbe642/aed60e9efa3f8e554c48825a980055b5.jpeg"
-   ],
-   "videos": [],
-   "traits": [],
-   "color": "Tan",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 1,
-   "campus": "Tarrytown Adoption Center",
-   "stage": "Puppy",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
-  },
-  {
    "id": "200295",
    "name": "Nox",
    "breed": "Chihuahua, Short Coat/Mixed Breed (Small)",
@@ -160,6 +137,29 @@
    "videos": [],
    "traits": [],
    "color": "Black",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 1,
+   "campus": "Tarrytown Adoption Center",
+   "stage": "Puppy",
+   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
+  },
+  {
+   "id": "200293",
+   "name": "Lumos",
+   "breed": "Chihuahua, Short Coat/Mixed Breed (Small)",
+   "sex": "Female",
+   "ageMonths": 9,
+   "age": "9 months",
+   "weight": "10 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/53f6f06962ec228f094ea6e5f7dbe642/aed60e9efa3f8e554c48825a980055b5.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/53f6f06962ec228f094ea6e5f7dbe642/aed60e9efa3f8e554c48825a980055b5.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Tan",
    "altered": false,
    "since": "December 2026",
    "daysWithUs": 1,
@@ -262,29 +262,6 @@
    "since": "November 2026",
    "daysWithUs": 38,
    "campus": "In a foster home",
-   "stage": "Adult",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
-  },
-  {
-   "id": "200301",
-   "name": "Aveline",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "ageMonths": 24,
-   "age": "2 years",
-   "weight": "20 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/1d64bfd2df71e3d11a798fda9fb55fa4/d361288da16be8efefcedceda80d4663.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/1d64bfd2df71e3d11a798fda9fb55fa4/d361288da16be8efefcedceda80d4663.jpeg"
-   ],
-   "videos": [],
-   "traits": [],
-   "color": "Black/White",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 1,
-   "campus": "Town Lake Animal Center",
    "stage": "Adult",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
@@ -401,6 +378,40 @@
    "campus": "Transport Hub, Elgin",
    "stage": "Adult",
    "bio": "Say hello to Brady, a charming Jack Russell Terrier with a wonderful personality and a whole lot of love to give. If you are looking for an all-around great companion who fits seamlessly into daily life, Brady is ready to steal your heart.\n\nBrady is the ultimate social butterfly. He is wonderfully friendly with everyone he meets\u2014adults, kids, and other dogs alike. With his easygoing, pleasant nature, he\u2019s just as happy making new friends at the park as he is hanging out with the whole family at home. He brings that classic, endearing Jack Russell spirit paired with a genuinely sweet temperament that makes him an absolute joy to be around.\n\nBecause he gets along so well with both people and pups, Brady would thrive in almost any loving household\u2014whether you have a busy family with kids, a resident dog looking for a buddy, or you\u2019re simply looking for a loyal sidekick for your daily walks and couch time.\n\nBrady is currently located at our Elgin transport hub. If you are interested in meeting him or have any questions, please email us at transporthub@austinpetsalive.org"
+  },
+  {
+   "id": "102762",
+   "name": "Grasshopper",
+   "breed": "Terrier, American Pit Bull/Boxer",
+   "sex": "Female",
+   "ageMonths": 63,
+   "age": "5 years",
+   "weight": "22 lb",
+   "where": "In a foster home",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/9f8608d72fcb80c3a84b1c505fccc7c3/20220107142703.png",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/9f8608d72fcb80c3a84b1c505fccc7c3/20220107142703.png",
+    "https://new-s3.shelterluv.com/profile-pictures/6991a724a688e17b64a06881b4e7f4ad/20220107142646.png",
+    "https://new-s3.shelterluv.com/profile-pictures/101ff071c6371f208a3654abf927ca67/20220107142632.png",
+    "https://new-s3.shelterluv.com/profile-pictures/090a67c60770ddf00e1d78e1770c6954/20211206131458.png",
+    "https://new-s3.shelterluv.com/profile-pictures/e4082430e04a037fdadd63f7ccd4b8b5/20211206131443.png",
+    "https://new-s3.shelterluv.com/profile-pictures/0ce6a6b9ab07691454fef62dcee73d79/20211204162734.png",
+    "https://new-s3.shelterluv.com/profile-pictures/c4ec3edc61cc1e091dd22a8a5c00e4e8/20211114093141.png"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=3XO3aNJu1Zc"
+   ],
+   "traits": [
+    "Crate-Trained",
+    "Foster Needed - Urgent"
+   ],
+   "color": "Brown/White",
+   "altered": true,
+   "since": "December 2026",
+   "daysWithUs": 0,
+   "campus": "In a foster home",
+   "stage": "Adult",
+   "bio": "If you come meet Grasshopper, you will see why she's really well-named. She'll go hopping up the stairs to greet you. This lively puppy can be a ball of energy, but she's also a sweet, snuggly girl. She'll curl up in your lap and will always want to be as close to you as she can. \n\nThis sweet girl warms up right away to new people she meets. Now in foster care, she loves getting all the attention she can, and in return, she's very loving. Her perfect day begins with playing with her foster's 3-year-old dog. Then she's happy to munch her chew toys, sunbathe on the porch - and try to steal all the shoes she can find. She came to APA! with a front paw and bowed leg problem that caused her to walk with a slight wobble. Growing up, she's gotten much better and now runs and plays constantly. \n\nShe's a very curious girl who's walking well on her leash. She can be timid when seeing new objects, so may lay down if something spooks her. At home, she's eager to learn and already mostly understands &quot;sit. She's making progress on her house-training, learning to go outside. And she's amazing in her crate, settling in it quickly and doing well when her fosters are away. \n\nThis gem of a puppy will be well suited to most homes. Come meet her. She'll love to hop right home with you."
   },
   {
    "id": "197631",
