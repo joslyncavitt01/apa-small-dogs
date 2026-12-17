@@ -1,6 +1,32 @@
 {
- "updated": "December 17, 2026 at 6:58 AM",
+ "updated": "December 17, 2026 at 7:28 AM",
  "dogs": [
+  {
+   "id": "200266",
+   "name": "Snickerdoodle",
+   "breed": "Dachshund/Mixed Breed (Small)",
+   "sex": "Female",
+   "ageMonths": 2,
+   "age": "2 months",
+   "weight": "6 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/a57c1797bf6f9fb4acd765cfc6999f12/1d286d93b94a1f8811726da190233001.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/a57c1797bf6f9fb4acd765cfc6999f12/1d286d93b94a1f8811726da190233001.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/0f6d5753d94a493bbbc87220f7b0e9c4/e87af4edfb3f501fd8ca5217f0557b38.jpg",
+    "https://new-s3.shelterluv.com/profile-pictures/cf15e3669a543c0bc9c049a81bd76330/dd653e381b5fe86a3a3c51b1e55dd802.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/2ea30301214d2fda0c417a129b7a554b/3a62ae86f15a453797420196649b4b8b.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Tan",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 3,
+   "campus": "At the shelter",
+   "stage": "Puppy",
+   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
+  },
   {
    "id": "200265",
    "name": "Tilly",
@@ -23,32 +49,6 @@
    "traits": [
     "Foster Needed - Urgent"
    ],
-   "color": "Tan",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 3,
-   "campus": "At the shelter",
-   "stage": "Puppy",
-   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
-  },
-  {
-   "id": "200266",
-   "name": "Snickerdoodle",
-   "breed": "Dachshund/Mixed Breed (Small)",
-   "sex": "Female",
-   "ageMonths": 2,
-   "age": "2 months",
-   "weight": "6 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/a57c1797bf6f9fb4acd765cfc6999f12/1d286d93b94a1f8811726da190233001.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/a57c1797bf6f9fb4acd765cfc6999f12/1d286d93b94a1f8811726da190233001.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/0f6d5753d94a493bbbc87220f7b0e9c4/e87af4edfb3f501fd8ca5217f0557b38.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/cf15e3669a543c0bc9c049a81bd76330/dd653e381b5fe86a3a3c51b1e55dd802.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/2ea30301214d2fda0c417a129b7a554b/3a62ae86f15a453797420196649b4b8b.jpeg"
-   ],
-   "videos": [],
-   "traits": [],
    "color": "Tan",
    "altered": false,
    "since": "December 2026",
