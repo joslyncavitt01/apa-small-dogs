@@ -1,5 +1,5 @@
 {
- "updated": "December 21, 2026 at 11:59 AM",
+ "updated": "December 21, 2026 at 2:03 PM",
  "dogs": [
   {
    "id": "200293",
@@ -292,31 +292,6 @@
    "altered": false,
    "since": "October 2026",
    "daysWithUs": 64,
-   "campus": "In a foster home",
-   "stage": "Senior",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
-  },
-  {
-   "id": "199496",
-   "name": "Pender",
-   "breed": "Chihuahua, Long Coat/Mixed Breed (Small)",
-   "sex": "Female",
-   "ageMonths": 131,
-   "age": "10 years",
-   "weight": "16 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/50ad6d5e50ff22d0be524db723885b68/0f197082c68ba5b5161f8efb121fa5ca.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/50ad6d5e50ff22d0be524db723885b68/0f197082c68ba5b5161f8efb121fa5ca.jpeg"
-   ],
-   "videos": [],
-   "traits": [
-    "Blind Dog"
-   ],
-   "color": "Cream",
-   "altered": true,
-   "since": "November 2026",
-   "daysWithUs": 43,
    "campus": "In a foster home",
    "stage": "Senior",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
