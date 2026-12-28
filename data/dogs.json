@@ -1,31 +1,28 @@
 {
- "updated": "December 28, 2026 at 10:36 AM",
+ "updated": "December 28, 2026 at 11:06 AM",
  "dogs": [
   {
-   "id": "200469",
-   "name": "Flick",
-   "breed": "Chihuahua/Dachshund",
+   "id": "199986",
+   "name": "Jed",
+   "breed": "Mixed Breed (Small)",
    "sex": "Male",
    "ageMonths": 2,
    "age": "2 months",
-   "weight": "8 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/2db3d87aeb8a68e62a079200a9532cc7/58648e5cb1b03a64af4de46175704d36.jpeg",
+   "weight": "6 lb",
+   "where": "In a foster home",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg",
    "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/2db3d87aeb8a68e62a079200a9532cc7/58648e5cb1b03a64af4de46175704d36.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/8d7440bf4adfba45ec795d775932f636/104bd3e1787c29b9015477efa79682a0.jpeg"
+    "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg"
    ],
    "videos": [],
-   "traits": [
-    "Foster Needed - Urgent"
-   ],
-   "color": "Tan/Cream",
+   "traits": [],
+   "color": "Grey",
    "altered": false,
    "since": "December 2026",
-   "daysWithUs": 9,
-   "campus": "At the shelter",
+   "daysWithUs": 27,
+   "campus": "In a foster home",
    "stage": "Puppy",
-   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
+   "bio": "Meet Jed, a tiny little guy who is just starting to discover how big and wonderful the world can be! At this tender stage of life, every squeaky toy, sunny patch on the floor, and gentle belly rub is a brand-new adventure. Jed is looking for a patient, loving home ready to show him the ropes, celebrate all his puppy milestones, and give him a cozy spot to curl up after a busy day of exploring. If you're ready to raise a loyal best friend from the ground up, Jed is ready to grow right alongside you."
   },
   {
    "id": "200470",
@@ -45,6 +42,32 @@
     "Foster Needed - Urgent"
    ],
    "color": "Cream",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 9,
+   "campus": "At the shelter",
+   "stage": "Puppy",
+   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
+  },
+  {
+   "id": "200469",
+   "name": "Flick",
+   "breed": "Chihuahua/Dachshund",
+   "sex": "Male",
+   "ageMonths": 2,
+   "age": "2 months",
+   "weight": "8 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/2db3d87aeb8a68e62a079200a9532cc7/58648e5cb1b03a64af4de46175704d36.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/2db3d87aeb8a68e62a079200a9532cc7/58648e5cb1b03a64af4de46175704d36.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/8d7440bf4adfba45ec795d775932f636/104bd3e1787c29b9015477efa79682a0.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Foster Needed - Urgent"
+   ],
+   "color": "Tan/Cream",
    "altered": false,
    "since": "December 2026",
    "daysWithUs": 9,
@@ -78,29 +101,6 @@
    "campus": "At the shelter",
    "stage": "Puppy",
    "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
-  },
-  {
-   "id": "199986",
-   "name": "Jed",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "ageMonths": 2,
-   "age": "2 months",
-   "weight": "6 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg"
-   ],
-   "videos": [],
-   "traits": [],
-   "color": "Grey",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 27,
-   "campus": "In a foster home",
-   "stage": "Puppy",
-   "bio": "Meet Jed, a tiny little guy who is just starting to discover how big and wonderful the world can be! At this tender stage of life, every squeaky toy, sunny patch on the floor, and gentle belly rub is a brand-new adventure. Jed is looking for a patient, loving home ready to show him the ropes, celebrate all his puppy milestones, and give him a cozy spot to curl up after a busy day of exploring. If you're ready to raise a loyal best friend from the ground up, Jed is ready to grow right alongside you."
   },
   {
    "id": "193089",
