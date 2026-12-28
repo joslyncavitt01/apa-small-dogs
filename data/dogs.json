@@ -1,32 +1,6 @@
 {
- "updated": "December 28, 2026 at 12:37 PM",
+ "updated": "December 28, 2026 at 1:07 PM",
  "dogs": [
-  {
-   "id": "200469",
-   "name": "Flick",
-   "breed": "Chihuahua/Dachshund",
-   "sex": "Male",
-   "ageMonths": 2,
-   "age": "2 months",
-   "weight": "8 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/2db3d87aeb8a68e62a079200a9532cc7/58648e5cb1b03a64af4de46175704d36.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/2db3d87aeb8a68e62a079200a9532cc7/58648e5cb1b03a64af4de46175704d36.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/8d7440bf4adfba45ec795d775932f636/104bd3e1787c29b9015477efa79682a0.jpeg"
-   ],
-   "videos": [],
-   "traits": [
-    "Foster Needed - Urgent"
-   ],
-   "color": "Tan/Cream",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 9,
-   "campus": "At the shelter",
-   "stage": "Puppy",
-   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
-  },
   {
    "id": "200468",
    "name": "Mrs Parker",
@@ -47,6 +21,32 @@
     "Foster Needed - Urgent"
    ],
    "color": "Black/Tan",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 9,
+   "campus": "At the shelter",
+   "stage": "Puppy",
+   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org."
+  },
+  {
+   "id": "200469",
+   "name": "Flick",
+   "breed": "Chihuahua/Dachshund",
+   "sex": "Male",
+   "ageMonths": 2,
+   "age": "2 months",
+   "weight": "8 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/2db3d87aeb8a68e62a079200a9532cc7/58648e5cb1b03a64af4de46175704d36.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/2db3d87aeb8a68e62a079200a9532cc7/58648e5cb1b03a64af4de46175704d36.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/8d7440bf4adfba45ec795d775932f636/104bd3e1787c29b9015477efa79682a0.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Foster Needed - Urgent"
+   ],
+   "color": "Tan/Cream",
    "altered": false,
    "since": "December 2026",
    "daysWithUs": 9,
@@ -101,6 +101,34 @@
    "campus": "In a foster home",
    "stage": "Puppy",
    "bio": "Meet Jed, a tiny little guy who is just starting to discover how big and wonderful the world can be! At this tender stage of life, every squeaky toy, sunny patch on the floor, and gentle belly rub is a brand-new adventure. Jed is looking for a patient, loving home ready to show him the ropes, celebrate all his puppy milestones, and give him a cozy spot to curl up after a busy day of exploring. If you're ready to raise a loyal best friend from the ground up, Jed is ready to grow right alongside you."
+  },
+  {
+   "id": "200354",
+   "name": "Flaggermus",
+   "breed": "Chihuahua/Mixed Breed (Small)",
+   "sex": "Male",
+   "ageMonths": 12,
+   "age": "1 year",
+   "weight": "10 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/72c9359defd1d60da962bf0b4121767f/7574115eaccf16aaa17be4f3c54c999d.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/72c9359defd1d60da962bf0b4121767f/7574115eaccf16aaa17be4f3c54c999d.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/d10c265770ab0056068192e148b9b3ce/4030d9c37b11451f634d8049ddab85ab.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/63fc42872194d28c9e8aad3c31d92ae9/83f94f7aaa80145bcb8a8ea3d00db78a.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/b1d2e37cb38b13bdd2f415aa47655460/fa7ffbe29311df213ed1853ce69517e9.jpeg"
+   ],
+   "videos": [],
+   "traits": [
+    "Foster Needed - Urgent"
+   ],
+   "color": "Black",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 12,
+   "campus": "At the shelter",
+   "stage": "Adult",
+   "bio": "This adorable pup is undergoing Parvo treatment through APA! and is expected to make a full recovery.  They are not quite out of the woods yet and will need a few more days to complete treatment before leaving the Parvo ward; but that doesn\u2019t mean they can\u2019t start getting the word out that they need an adopter lined up for when they are ready to leave!  If you are interested in learning more about me you can email tarrytown.dog@austinpetsalive.org.  Please be aware that they absolutely cannot go home until they test negative, but we will be taking 1-2 people\u2019s information to be lined up for their adoption."
   },
   {
    "id": "193089",
