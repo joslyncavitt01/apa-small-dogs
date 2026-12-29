@@ -1,6 +1,29 @@
 {
- "updated": "December 28, 2026 at 6:37 PM",
+ "updated": "December 28, 2026 at 7:07 PM",
  "dogs": [
+  {
+   "id": "199986",
+   "name": "Jed",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "ageMonths": 2,
+   "age": "2 months",
+   "weight": "6 lb",
+   "where": "In a foster home",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Grey",
+   "altered": false,
+   "since": "December 2026",
+   "daysWithUs": 27,
+   "campus": "In a foster home",
+   "stage": "Puppy",
+   "bio": "Meet Jed, a tiny little guy who is just starting to discover how big and wonderful the world can be! At this tender stage of life, every squeaky toy, sunny patch on the floor, and gentle belly rub is a brand-new adventure. Jed is looking for a patient, loving home ready to show him the ropes, celebrate all his puppy milestones, and give him a cozy spot to curl up after a busy day of exploring. If you're ready to raise a loyal best friend from the ground up, Jed is ready to grow right alongside you."
+  },
   {
    "id": "200469",
    "name": "Flick",
@@ -27,83 +50,6 @@
    "campus": "Tarrytown Adoption Center",
    "stage": "Puppy",
    "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter has beat parvo, showing us every day what resilience truly means. They're ready for a home and they deserve a place filled with love, care, and happiness."
-  },
-  {
-   "id": "200468",
-   "name": "Mrs Parker",
-   "breed": "Chihuahua/Mixed Breed (Small)",
-   "sex": "Female",
-   "ageMonths": 2,
-   "age": "2 months",
-   "weight": "8 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/85a61886d5480f9a7ad1591ceabc1867/4f1a66b389d7379f7c3696baa3f28155.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/85a61886d5480f9a7ad1591ceabc1867/4f1a66b389d7379f7c3696baa3f28155.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/50c0ae27b7054525a5353e987085ddaa/36541291aa227e15f5bef419f8e28756.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/fcc472b8fb68f2defa3a4e0dc2c0ad52/85684272fa0fc75f8d7bd5aa5ad01acc.jpeg"
-   ],
-   "videos": [],
-   "traits": [
-    "Foster Needed - Urgent",
-    "Parvo watch - 7 Days"
-   ],
-   "color": "Black/Tan",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 9,
-   "campus": "Tarrytown Adoption Center",
-   "stage": "Puppy",
-   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter has beat parvo, showing us every day what resilience truly means. They're ready for a home and they deserve a place filled with love, care, and happiness."
-  },
-  {
-   "id": "200470",
-   "name": "Schwartz",
-   "breed": "Chihuahua/Mixed Breed (Small)",
-   "sex": "Male",
-   "ageMonths": 2,
-   "age": "2 months",
-   "weight": "8 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/f8390a3dc7cf58c9ba2d37f726640012/b04ef2adfb62f0b48f38407d09df3df0.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/f8390a3dc7cf58c9ba2d37f726640012/b04ef2adfb62f0b48f38407d09df3df0.jpeg"
-   ],
-   "videos": [],
-   "traits": [
-    "Foster Needed - Urgent",
-    "Parvo watch - 7 Days"
-   ],
-   "color": "Cream",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 9,
-   "campus": "Tarrytown Adoption Center",
-   "stage": "Puppy",
-   "bio": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter has beat parvo, showing us every day what resilience truly means. They're ready for a home and they deserve a place filled with love, care, and happiness."
-  },
-  {
-   "id": "199986",
-   "name": "Jed",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "ageMonths": 2,
-   "age": "2 months",
-   "weight": "6 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg"
-   ],
-   "videos": [],
-   "traits": [],
-   "color": "Grey",
-   "altered": false,
-   "since": "December 2026",
-   "daysWithUs": 27,
-   "campus": "In a foster home",
-   "stage": "Puppy",
-   "bio": "Meet Jed, a tiny little guy who is just starting to discover how big and wonderful the world can be! At this tender stage of life, every squeaky toy, sunny patch on the floor, and gentle belly rub is a brand-new adventure. Jed is looking for a patient, loving home ready to show him the ropes, celebrate all his puppy milestones, and give him a cozy spot to curl up after a busy day of exploring. If you're ready to raise a loyal best friend from the ground up, Jed is ready to grow right alongside you."
   },
   {
    "id": "200354",
