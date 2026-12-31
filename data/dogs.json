@@ -1,6 +1,37 @@
 {
- "updated": "December 31, 2026 at 2:51 PM",
+ "updated": "December 31, 2026 at 3:21 PM",
  "dogs": [
+  {
+   "id": "199797",
+   "name": "Tinsel",
+   "breed": "Chihuahua",
+   "sex": "Male",
+   "ageMonths": 1,
+   "age": "1 month",
+   "weight": "4 lb",
+   "where": "In a foster home",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/55383615a64d6354a871ca10b0c97ac1/c929fe2e0a4770ab42eb73c35924f845.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/55383615a64d6354a871ca10b0c97ac1/c929fe2e0a4770ab42eb73c35924f845.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/d6d490e2f3f7b003598020b2c6c359a7/c57b5e84833e6e93de70a4fe07be300b.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/14e812059ad2931c207768ec4bd4355f/0757107d0d17fb0aa7f28750010f317f.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/17b461363e145584677d63fbc74a3880/2033f4984f38916518fdbefac619459b.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/4159bd722a33c3dd2e5356bb1c78981b/fb785ff338e1ba498990c0c076a23d37.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/8afd2d8ce1b4ab1c677fb5f9018a2786/84dff0ea9b7a2e5557ae63383d686003.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/79cf2c727aae321a4fcff4ac42545aa6/c15a17bbaf0a50af32e61c1d00b778e1.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/8d775afbc434ac5b5576af5f30988943/5349274684f7fe1c23a843d2e9f3800a.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/5e9d89e2e893bfa08af870a09a22a195/b6724cc69d6a27b2b320d436efd65c51.jpg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Tan",
+   "altered": false,
+   "since": "November 2026",
+   "daysWithUs": 42,
+   "campus": "In a foster home",
+   "stage": "Puppy",
+   "bio": "Meet Tinsel, a little boy with a big voice and a soft spot for Mom. He\u2019s mid-sized among his siblings and loves bursts of play and romping with the litter, followed by a well-earned nap. \n\nTinsel is still very young and will need plenty of attention, patient training, and loving care as he grows. \n\nIf you\u2019re looking for a playful pup who\u2019ll keep you company and make sure you know what he\u2019s thinking, Tinsel might be your guy! Inquire today to meet him!"
+  },
   {
    "id": "199794",
    "name": "Fruit Cake",
@@ -61,37 +92,6 @@
    "campus": "In a foster home",
    "stage": "Puppy",
    "bio": "Egg Nog is the biggest pup in the litter and a brave little explorer. She\u2019s often the first to try something new or greet someone, and her tufty face hints at a bit of terrier in her mix. She\u2019s quick to get up for playtime, but frequent puppy naps are still a must. \n\nEgg Nog is very young and will need plenty of attention, patient training, and loving care as she grows. \n\nReady for a curious, confident companion to join your adventures? Egg Nog might be your perfect match! Inquire today to meet her!"
-  },
-  {
-   "id": "199797",
-   "name": "Tinsel",
-   "breed": "Chihuahua",
-   "sex": "Male",
-   "ageMonths": 1,
-   "age": "1 month",
-   "weight": "4 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/55383615a64d6354a871ca10b0c97ac1/c929fe2e0a4770ab42eb73c35924f845.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/55383615a64d6354a871ca10b0c97ac1/c929fe2e0a4770ab42eb73c35924f845.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/d6d490e2f3f7b003598020b2c6c359a7/c57b5e84833e6e93de70a4fe07be300b.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/14e812059ad2931c207768ec4bd4355f/0757107d0d17fb0aa7f28750010f317f.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/17b461363e145584677d63fbc74a3880/2033f4984f38916518fdbefac619459b.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/4159bd722a33c3dd2e5356bb1c78981b/fb785ff338e1ba498990c0c076a23d37.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/8afd2d8ce1b4ab1c677fb5f9018a2786/84dff0ea9b7a2e5557ae63383d686003.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/79cf2c727aae321a4fcff4ac42545aa6/c15a17bbaf0a50af32e61c1d00b778e1.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/8d775afbc434ac5b5576af5f30988943/5349274684f7fe1c23a843d2e9f3800a.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/5e9d89e2e893bfa08af870a09a22a195/b6724cc69d6a27b2b320d436efd65c51.jpg"
-   ],
-   "videos": [],
-   "traits": [],
-   "color": "Tan",
-   "altered": false,
-   "since": "November 2026",
-   "daysWithUs": 42,
-   "campus": "In a foster home",
-   "stage": "Puppy",
-   "bio": "Meet Tinsel, a little boy with a big voice and a soft spot for Mom. He\u2019s mid-sized among his siblings and loves bursts of play and romping with the litter, followed by a well-earned nap. \n\nTinsel is still very young and will need plenty of attention, patient training, and loving care as he grows. \n\nIf you\u2019re looking for a playful pup who\u2019ll keep you company and make sure you know what he\u2019s thinking, Tinsel might be your guy! Inquire today to meet him!"
   },
   {
    "id": "199796",
@@ -165,9 +165,7 @@
     "https://new-s3.shelterluv.com/profile-pictures/345f9b09e8a22b355d7688d09e23fdc2/11ffee5e0fc4ea3783d75ebcbb916b36.jpeg"
    ],
    "videos": [],
-   "traits": [
-    "Foster Needed - Urgent"
-   ],
+   "traits": [],
    "color": "Tan",
    "altered": false,
    "since": "December 2026",
@@ -185,11 +183,17 @@
    "age": "2 months",
    "weight": "6 lb",
    "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/b4ad9b6e6387da1bea9c6fd3194fea26/bf3c712d2b667675c1696589aa4607c0.jpeg",
    "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/b4ad9b6e6387da1bea9c6fd3194fea26/bf3c712d2b667675c1696589aa4607c0.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/12dc5bedd4034df42cdf1e08d1401304/507a22c8c9b82697e74f88dd19e3edde.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/8ed843f22b058798ef8af74c4e1f614d/97e40c96b2904565f9beee67bef45988.JPEG",
+    "https://new-s3.shelterluv.com/profile-pictures/2ad6516f1ce63682d46c6f24d62a05c2/7a30a9fbb34c6e291af615d631fbc09d.JPEG",
     "https://new-s3.shelterluv.com/profile-pictures/ec1b4d9029eae9696206f602ca41a09f/1f5160f7ed899c57080bd817de3cda8a.jpeg"
    ],
-   "videos": [],
+   "videos": [
+    "https://www.youtube.com/watch?v=NTHSFosu9CE"
+   ],
    "traits": [],
    "color": "Grey",
    "altered": false,
@@ -226,38 +230,6 @@
    "bio": "This adorable pup is undergoing Parvo treatment through APA! and is expected to make a full recovery.  They are not quite out of the woods yet and will need a few more days to complete treatment before leaving the Parvo ward; but that doesn\u2019t mean they can\u2019t start getting the word out that they need an adopter lined up for when they are ready to leave!  If you are interested in learning more about me you can email tarrytown.dog@austinpetsalive.org.  Please be aware that they absolutely cannot go home until they test negative, but we will be taking 1-2 people\u2019s information to be lined up for their adoption."
   },
   {
-   "id": "199349",
-   "name": "Peanut",
-   "breed": "Retriever, Labrador",
-   "sex": "Female",
-   "ageMonths": 20,
-   "age": "1 year",
-   "weight": "22 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/bb9e7ac657e53cf7267dad58d5519b38/23849cf61456dde4513ead3d329299e1.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/bb9e7ac657e53cf7267dad58d5519b38/23849cf61456dde4513ead3d329299e1.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/15e44efaac1283ff5b6ec213213c3654/e3e1cf17d3fb95fa382982dfec9240ff.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/5d4b264e53a05c6b479eceae82646149/8487e3f9a4b308ce23ed7231ad83df60.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/3c80d2faa3a56b98d6b56594a4e43176/80a970b0e7a387030fa643ae672b4e72.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/1119b7e095c8af37a83ccf3f57b8b760/eb4feb9dc12e64acf294ffd7af9e2746.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/a251b5febde1034bf649296e84fc11e1/4b6806eed33547eb0aad6177eff58786.JPG",
-    "https://new-s3.shelterluv.com/profile-pictures/847b2720ced5bb9528cdf33f61c358f8/61978e71842c679c983e0ba2db431dae.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/6a64478c51bb7b97cd1b62c55ba5100f/eb2da1d355d1ebeff5b410ef1a3d01a5.jpg"
-   ],
-   "videos": [],
-   "traits": [
-    "Crate-Trained"
-   ],
-   "color": "Tan",
-   "altered": true,
-   "since": "November 2026",
-   "daysWithUs": 53,
-   "campus": "Town Lake Animal Center",
-   "stage": "Adult",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
-  },
-  {
    "id": "193089",
    "name": "Pip",
    "breed": "Maltese",
@@ -292,6 +264,38 @@
    "campus": "In a foster home",
    "stage": "Adult",
    "bio": "Pip is a very curious and super playful dog, he loves to play fetch and will bring the toy of his daily choice (he rotates through all of them) to throw it for him, we haven't discovered what is the maximum amount of time he can do it for, he has quite the stamina. He loves going on walks and does not pull the leash, he can spend a long time in just one spot sniffing and carefully exploring. He is super motivated by food, and if he can see his food on the counter, he will constantly stare at it. \nOnce he warms up to people, he is very affectionate and gets quickly attached. He loves to snuggle, and just be close to people, but his safe space is his little dog bed, he will climb in when it is time to go to sleep or whenever he wants to take a nap during the day."
+  },
+  {
+   "id": "199349",
+   "name": "Peanut",
+   "breed": "Retriever, Labrador",
+   "sex": "Female",
+   "ageMonths": 20,
+   "age": "1 year",
+   "weight": "22 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/bb9e7ac657e53cf7267dad58d5519b38/23849cf61456dde4513ead3d329299e1.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/bb9e7ac657e53cf7267dad58d5519b38/23849cf61456dde4513ead3d329299e1.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/15e44efaac1283ff5b6ec213213c3654/e3e1cf17d3fb95fa382982dfec9240ff.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/5d4b264e53a05c6b479eceae82646149/8487e3f9a4b308ce23ed7231ad83df60.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/3c80d2faa3a56b98d6b56594a4e43176/80a970b0e7a387030fa643ae672b4e72.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/1119b7e095c8af37a83ccf3f57b8b760/eb4feb9dc12e64acf294ffd7af9e2746.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/a251b5febde1034bf649296e84fc11e1/4b6806eed33547eb0aad6177eff58786.JPG",
+    "https://new-s3.shelterluv.com/profile-pictures/847b2720ced5bb9528cdf33f61c358f8/61978e71842c679c983e0ba2db431dae.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/6a64478c51bb7b97cd1b62c55ba5100f/eb2da1d355d1ebeff5b410ef1a3d01a5.jpg"
+   ],
+   "videos": [],
+   "traits": [
+    "Crate-Trained"
+   ],
+   "color": "Tan",
+   "altered": true,
+   "since": "November 2026",
+   "daysWithUs": 53,
+   "campus": "Town Lake Animal Center",
+   "stage": "Adult",
+   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
    "id": "199793",
