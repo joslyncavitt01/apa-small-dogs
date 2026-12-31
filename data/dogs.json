@@ -1,5 +1,5 @@
 {
- "updated": "December 31, 2026 at 1:15 PM",
+ "updated": "December 31, 2026 at 2:21 PM",
  "dogs": [
   {
    "id": "199794",
@@ -33,6 +33,36 @@
    "bio": "Fruit Cake is a sweet, medium-sized girl who appreciates a good nap. She may have a little terrier in her, and when something exciting is happening, she\u2019s happy to hop up and join the fun before returning to a cozy snooze or snuggle. She\u2019s still very young and will need plenty of attention, patient training, and loving care as she grows. \n\nIf you have room in your home for a mellow cuddle buddy with a playful side, Fruit Cake would love to meet you! Inquire today to meet her!"
   },
   {
+   "id": "199795",
+   "name": "Egg Nog",
+   "breed": "Chihuahua",
+   "sex": "Female",
+   "ageMonths": 1,
+   "age": "1 month",
+   "weight": "5 lb",
+   "where": "In a foster home",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/d4988e09a49137b2047291ffb63f983a/09f0e2ad972a7d28d7db767b0cd622a9.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/d4988e09a49137b2047291ffb63f983a/09f0e2ad972a7d28d7db767b0cd622a9.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/2f4e31a3c9c3943db55375c66797ee49/10518758c3314fad34b2df892baf0baf.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/a68e70a1ba7d5ad9d96130f8a8365988/c302e78039178467fa8802ca74920895.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/0dffea3815ef7eedb1cdef9393db93ad/b3e6d140719bad2d01e02e7401847d02.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/75b5e273f17c7a53cd512b1f6749d027/ab6cb8b4b339646f754f473c78af323d.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/73e3959fc52c37291c220a431b4d7050/fbeadefe883e41bbc56b781716dca3c1.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/02802292ae7c7f4be1f2d56560e20e22/2483422cace51bd989f73b2b1a805306.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/9509798ca65d1d580b0c46fb7f1f80db/032b96bb66f8a788b9e375e36eda2715.jpg"
+   ],
+   "videos": [],
+   "traits": [],
+   "color": "Black",
+   "altered": false,
+   "since": "November 2026",
+   "daysWithUs": 42,
+   "campus": "In a foster home",
+   "stage": "Puppy",
+   "bio": "Egg Nog is the biggest pup in the litter and a brave little explorer. She\u2019s often the first to try something new or greet someone, and her tufty face hints at a bit of terrier in her mix. She\u2019s quick to get up for playtime, but frequent puppy naps are still a must. \n\nEgg Nog is very young and will need plenty of attention, patient training, and loving care as she grows. \n\nReady for a curious, confident companion to join your adventures? Egg Nog might be your perfect match! Inquire today to meet her!"
+  },
+  {
    "id": "199797",
    "name": "Tinsel",
    "breed": "Chihuahua",
@@ -62,36 +92,6 @@
    "campus": "In a foster home",
    "stage": "Puppy",
    "bio": "Meet Tinsel, a little boy with a big voice and a soft spot for Mom. He\u2019s mid-sized among his siblings and loves bursts of play and romping with the litter, followed by a well-earned nap. \n\nTinsel is still very young and will need plenty of attention, patient training, and loving care as he grows. \n\nIf you\u2019re looking for a playful pup who\u2019ll keep you company and make sure you know what he\u2019s thinking, Tinsel might be your guy! Inquire today to meet him!"
-  },
-  {
-   "id": "199795",
-   "name": "Egg Nog",
-   "breed": "Chihuahua",
-   "sex": "Female",
-   "ageMonths": 1,
-   "age": "1 month",
-   "weight": "5 lb",
-   "where": "In a foster home",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/d4988e09a49137b2047291ffb63f983a/09f0e2ad972a7d28d7db767b0cd622a9.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/d4988e09a49137b2047291ffb63f983a/09f0e2ad972a7d28d7db767b0cd622a9.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/2f4e31a3c9c3943db55375c66797ee49/10518758c3314fad34b2df892baf0baf.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/a68e70a1ba7d5ad9d96130f8a8365988/c302e78039178467fa8802ca74920895.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/0dffea3815ef7eedb1cdef9393db93ad/b3e6d140719bad2d01e02e7401847d02.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/75b5e273f17c7a53cd512b1f6749d027/ab6cb8b4b339646f754f473c78af323d.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/73e3959fc52c37291c220a431b4d7050/fbeadefe883e41bbc56b781716dca3c1.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/02802292ae7c7f4be1f2d56560e20e22/2483422cace51bd989f73b2b1a805306.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/9509798ca65d1d580b0c46fb7f1f80db/032b96bb66f8a788b9e375e36eda2715.jpg"
-   ],
-   "videos": [],
-   "traits": [],
-   "color": "Black",
-   "altered": false,
-   "since": "November 2026",
-   "daysWithUs": 42,
-   "campus": "In a foster home",
-   "stage": "Puppy",
-   "bio": "Egg Nog is the biggest pup in the litter and a brave little explorer. She\u2019s often the first to try something new or greet someone, and her tufty face hints at a bit of terrier in her mix. She\u2019s quick to get up for playtime, but frequent puppy naps are still a must. \n\nEgg Nog is very young and will need plenty of attention, patient training, and loving care as she grows. \n\nReady for a curious, confident companion to join your adventures? Egg Nog might be your perfect match! Inquire today to meet her!"
   },
   {
    "id": "199796",
@@ -226,6 +226,38 @@
    "bio": "This adorable pup is undergoing Parvo treatment through APA! and is expected to make a full recovery.  They are not quite out of the woods yet and will need a few more days to complete treatment before leaving the Parvo ward; but that doesn\u2019t mean they can\u2019t start getting the word out that they need an adopter lined up for when they are ready to leave!  If you are interested in learning more about me you can email tarrytown.dog@austinpetsalive.org.  Please be aware that they absolutely cannot go home until they test negative, but we will be taking 1-2 people\u2019s information to be lined up for their adoption."
   },
   {
+   "id": "199349",
+   "name": "Peanut",
+   "breed": "Retriever, Labrador",
+   "sex": "Female",
+   "ageMonths": 20,
+   "age": "1 year",
+   "weight": "22 lb",
+   "where": "At the shelter",
+   "photo": "https://new-s3.shelterluv.com/profile-pictures/bb9e7ac657e53cf7267dad58d5519b38/23849cf61456dde4513ead3d329299e1.jpeg",
+   "photos": [
+    "https://new-s3.shelterluv.com/profile-pictures/bb9e7ac657e53cf7267dad58d5519b38/23849cf61456dde4513ead3d329299e1.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/15e44efaac1283ff5b6ec213213c3654/e3e1cf17d3fb95fa382982dfec9240ff.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/5d4b264e53a05c6b479eceae82646149/8487e3f9a4b308ce23ed7231ad83df60.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/3c80d2faa3a56b98d6b56594a4e43176/80a970b0e7a387030fa643ae672b4e72.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/1119b7e095c8af37a83ccf3f57b8b760/eb4feb9dc12e64acf294ffd7af9e2746.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/a251b5febde1034bf649296e84fc11e1/4b6806eed33547eb0aad6177eff58786.JPG",
+    "https://new-s3.shelterluv.com/profile-pictures/847b2720ced5bb9528cdf33f61c358f8/61978e71842c679c983e0ba2db431dae.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/6a64478c51bb7b97cd1b62c55ba5100f/eb2da1d355d1ebeff5b410ef1a3d01a5.jpg"
+   ],
+   "videos": [],
+   "traits": [
+    "Crate-Trained"
+   ],
+   "color": "Tan",
+   "altered": true,
+   "since": "November 2026",
+   "daysWithUs": 53,
+   "campus": "Town Lake Animal Center",
+   "stage": "Adult",
+   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
+  },
+  {
    "id": "193089",
    "name": "Pip",
    "breed": "Maltese",
@@ -260,38 +292,6 @@
    "campus": "In a foster home",
    "stage": "Adult",
    "bio": "Pip is a very curious and super playful dog, he loves to play fetch and will bring the toy of his daily choice (he rotates through all of them) to throw it for him, we haven't discovered what is the maximum amount of time he can do it for, he has quite the stamina. He loves going on walks and does not pull the leash, he can spend a long time in just one spot sniffing and carefully exploring. He is super motivated by food, and if he can see his food on the counter, he will constantly stare at it. \nOnce he warms up to people, he is very affectionate and gets quickly attached. He loves to snuggle, and just be close to people, but his safe space is his little dog bed, he will climb in when it is time to go to sleep or whenever he wants to take a nap during the day."
-  },
-  {
-   "id": "199349",
-   "name": "Peanut",
-   "breed": "Retriever, Labrador",
-   "sex": "Female",
-   "ageMonths": 20,
-   "age": "1 year",
-   "weight": "22 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/bb9e7ac657e53cf7267dad58d5519b38/23849cf61456dde4513ead3d329299e1.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/bb9e7ac657e53cf7267dad58d5519b38/23849cf61456dde4513ead3d329299e1.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/15e44efaac1283ff5b6ec213213c3654/e3e1cf17d3fb95fa382982dfec9240ff.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/5d4b264e53a05c6b479eceae82646149/8487e3f9a4b308ce23ed7231ad83df60.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/3c80d2faa3a56b98d6b56594a4e43176/80a970b0e7a387030fa643ae672b4e72.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/1119b7e095c8af37a83ccf3f57b8b760/eb4feb9dc12e64acf294ffd7af9e2746.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/a251b5febde1034bf649296e84fc11e1/4b6806eed33547eb0aad6177eff58786.JPG",
-    "https://new-s3.shelterluv.com/profile-pictures/847b2720ced5bb9528cdf33f61c358f8/61978e71842c679c983e0ba2db431dae.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/6a64478c51bb7b97cd1b62c55ba5100f/eb2da1d355d1ebeff5b410ef1a3d01a5.jpg"
-   ],
-   "videos": [],
-   "traits": [
-    "Crate-Trained"
-   ],
-   "color": "Tan",
-   "altered": true,
-   "since": "November 2026",
-   "daysWithUs": 53,
-   "campus": "Town Lake Animal Center",
-   "stage": "Adult",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
   {
    "id": "199793",
@@ -554,35 +554,6 @@
    "since": "September 2026",
    "daysWithUs": 100,
    "campus": "In a foster home",
-   "stage": "Senior",
-   "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
-  },
-  {
-   "id": "199337",
-   "name": "Jake",
-   "breed": "Chihuahua, Short Coat",
-   "sex": "Male",
-   "ageMonths": 170,
-   "age": "14 years",
-   "weight": "15 lb",
-   "where": "At the shelter",
-   "photo": "https://new-s3.shelterluv.com/profile-pictures/7125053c74efc61a19adbbd4fa800a1e/e5667e6d206f4727bfa48be52e821bbb.jpeg",
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/7125053c74efc61a19adbbd4fa800a1e/e5667e6d206f4727bfa48be52e821bbb.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/b7577c3713284e9b5282e9006203e1dc/03ed566751a213c8aaf21e84856e9a6b.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/81ace0e1f987922b32c59240c391150e/1e99c452ac62d8766a61047a538460dd.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/1df308dc40993b560d03dfbff195c987/a76c71f00b7f18f7ab5f88c210f69a78.jpeg"
-   ],
-   "videos": [],
-   "traits": [
-    "Good with Cats",
-    "Good with Kids"
-   ],
-   "color": "Brown/White",
-   "altered": false,
-   "since": "October 2026",
-   "daysWithUs": 64,
-   "campus": "Town Lake Animal Center",
    "stage": "Senior",
    "bio": "New to Austin Pets Alive! and ready to meet the family who will take them home."
   },
